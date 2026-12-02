@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeu de tarot en ligne : solo, tables, salons privés et tournoi</title>
+<meta name="description" content="Jeu de tarot en ligne : les quatre façons de jouer (solo contre l&#x27;ordinateur, tables publiques, salon privé, tournoi), choisir sa mise, gérer le temps de jeu et lire une donne sans voir les autres joueurs.">
+<link rel="canonical" href="https://tarot-gothique-2026.fr/jeu-de-tarot-en-ligne.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Jeu de tarot en ligne : solo, tables, salons privés et tournoi">
+<meta property="og:description" content="Jeu de tarot en ligne : les quatre façons de jouer (solo contre l&#x27;ordinateur, tables publiques, salon privé, tournoi), choisir sa mise, gérer le temps de jeu et lire une donne sans voir les autres joueurs.">
+<meta property="og:url" content="https://tarot-gothique-2026.fr/jeu-de-tarot-en-ligne.html">
+<meta property="og:image" content="https://tarot-gothique-2026.fr/images/jeu-de-tarot-en-ligne-garde-sans.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--fond:#0e0b14;--carte:#1a1522;--bord:#3a2d46;--or:#d9b45a;--texte:#ece6f2;--doux:#b3a8bf;--lien:#f0cf7a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 Georgia,"Times New Roman",serif}
+a{color:var(--lien)}
+header.bandeau{position:relative;min-height:min(62vh,620px);display:flex;align-items:flex-end;background:#000}
+header.bandeau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+header.bandeau .titre{position:relative;max-width:1000px;margin:0 auto;padding:32px 16px 40px;width:100%}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.chapo{font-size:1.15rem;max-width:720px;margin:0 0 1.2em}
+.boutons{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 18px;border-radius:6px;background:var(--or);color:#1a1208;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif}
+.btn.sec{background:transparent;color:var(--or);border:1px solid var(--or)}
+nav.menu{background:#130f1a;border-bottom:1px solid var(--bord);font-family:system-ui,sans-serif;font-size:.95rem}
+nav.menu ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0 auto;padding:10px 16px;max-width:1000px}
+nav.menu a{text-decoration:none}
+main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
+h2{color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+h3{font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+p,li{color:var(--texte)}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:1em 0}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.carte img{width:100%;height:auto;aspect-ratio:1024/460;object-fit:cover;display:block}
+.carte .corps{padding:14px 16px 16px}
+.carte p{margin:0;color:var(--doux);font-size:.97rem}
+figure{margin:1.4em 0}
+figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--bord)}
+figcaption{color:var(--doux);font-size:.9rem;margin-top:6px}
+table{width:100%;border-collapse:collapse;margin:1em 0;font-family:system-ui,sans-serif;font-size:.95rem}
+th,td{border:1px solid var(--bord);padding:8px 10px;text-align:left}
+th{background:var(--carte);color:var(--or)}
+.encadre{background:var(--carte);border-left:4px solid var(--or);padding:14px 18px;border-radius:6px;margin:1.4em 0}
+.plateformes .carte .corps{display:flex;flex-direction:column;gap:10px;height:100%}
+.plateformes .carte .btn{margin-top:auto;text-align:center}
+details{background:var(--carte);border:1px solid var(--bord);border-radius:8px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:bold}
+footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-ui,sans-serif;text-align:center;padding:24px 16px}
+@media (max-width:600px){body{font-size:16px}header.bandeau{min-height:min(70vh,560px)}th,td{padding:6px}}
+.fil{font:14px system-ui,sans-serif;color:var(--doux);margin:14px 0 0}.fil a{text-decoration:none}
+header.bandeau.court{min-height:min(42vh,420px)}
+header.bandeau.court::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,11,20,.97) 15%,rgba(14,11,20,.55) 60%,rgba(14,11,20,.15))}header.bandeau.court .titre{z-index:1}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Le jeu de tarot en ligne : quatre façons de jouer", "description": "Jeu de tarot en ligne : les quatre façons de jouer (solo contre l'ordinateur, tables publiques, salon privé, tournoi), choisir sa mise, gérer le temps de jeu et lire une donne sans voir les autres joueurs.", "inLanguage": "fr-FR", "url": "https://tarot-gothique-2026.fr/jeu-de-tarot-en-ligne.html", "image": "https://tarot-gothique-2026.fr/images/jeu-de-tarot-en-ligne-garde-sans.webp", "dateModified": "2026-12-02", "datePublished": "2026-12-02", "author": {"@type": "Person", "name": "Cyril Darbost"}, "isPartOf": {"@id": "https://tarot-gothique-2026.fr/#site"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Jeu de tarot", "item": "https://tarot-gothique-2026.fr/"}, {"@type": "ListItem", "position": 2, "name": "Le jeu de tarot en ligne : quatre façons de jouer", "item": "https://tarot-gothique-2026.fr/jeu-de-tarot-en-ligne.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Peut-on jouer au tarot en ligne gratuitement ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le solo contre l'ordinateur est gratuit et sans jetons, et les tables en ligne utilisent des jetons offerts chaque jour."}}, {"@type": "Question", "name": "Combien de temps dure une partie de tarot en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "Trois manches dans Tarot Gothique 2026, avec 20 secondes par action et par joueur."}}, {"@type": "Question", "name": "Faut-il un compte pour jouer au tarot en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas pour le solo contre l'ordinateur. Les tables publiques, le salon privé et le tournoi demandent un compte, créé avec Google ou une adresse e-mail."}}, {"@type": "Question", "name": "Les jetons du tarot en ligne valent-ils de l'argent ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Ils servent uniquement à jouer et ne peuvent pas être convertis en argent."}}]}]}
+</script>
+</head>
+<body>
+<header class="bandeau court">
+<img src="images/jeu-de-tarot-en-ligne-garde-sans.webp" width="1024" height="460" alt="Jeu de tarot en ligne : une Garde sans en cours dans Tarot Gothique 2026" fetchpriority="high">
+<div class="titre">
+<p class="fil"><a href="./">Jeu de tarot</a> › Guides</p>
+<h1>Le jeu de tarot en ligne : quatre façons de jouer</h1>
+<p class="chapo">Sur Internet, le jeu de tarot garde ses règles mais change de rythme. Voici les différentes manières de jouer en ligne, et ce qu'il faut savoir avant de s'asseoir à une table.</p>
+</div>
+</header>
+
+<nav class="menu" aria-label="Guides">
+<ul>
+<li><a href="./">Accueil</a></li>
+<li><a href="jeu-de-tarot-bouts.html">Les Bouts</a></li><li><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></li><li><a href="jeu-de-tarot-contrats.html">Les contrats</a></li><li><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></li><li><a href="jeu-de-tarot-multijoueur.html">Le jeu de tarot multijoueur</a></li><li><a href="jeu-de-tarot-a-5.html">Le tarot à 5</a></li><li><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></li><li><a href="jeu-de-tarot-en-ligne.html">Le jeu de tarot en ligne</a></li>
+<li><a href="./#telecharger">Télécharger</a></li>
+</ul>
+</nav>
+
+<main>
+<section id="quatre-facons">
+<h2>Quatre façons de jouer au tarot en ligne</h2>
+<div class="grille">
+<div class="carte"><h3>En solo</h3><p>Seul contre l'ordinateur, à 3, 4 ou 5. Pour s'entraîner à son rythme, sans adversaire humain.</p></div>
+<div class="carte"><h3>Tables publiques</h3><p>Des joueurs connectés au même moment, réunis à une table du format et de la mise choisis.</p></div>
+<div class="carte"><h3>Salon privé</h3><p>Une table réservée à vos amis, sur invitation. Les places libres reviennent à l'ordinateur.</p></div>
+<div class="carte"><h3>Tournoi</h3><p>Une compétition sur plusieurs jours, avec un classement et des lots.</p></div>
+</div>
+<p>Dans Tarot Gothique 2026, ces quatre modes existent sur Android, dans le navigateur et sur Linux, avec le même compte. Une partie compte toujours trois manches. Une connexion Internet est nécessaire, même pour le solo.</p>
+</section>
+
+<section id="solo">
+<h2>Le solo en ligne : s'entraîner contre l'ordinateur</h2>
+<p>Le solo est la porte d'entrée idéale du jeu de tarot en ligne. Les adversaires sont gérés par l'intelligence artificielle du jeu : ils enchérissent, appellent un Roi à cinq, écartent et défendent comme de vrais joueurs. Ces parties sont gratuites et ne demandent ni compte ni jetons.</p>
+<p>Pour débuter, l'École du tarot va plus loin : des parties guidées où chaque coup conseillé est expliqué.</p>
+</section>
+
+<section id="tables">
+<h2>Les tables en ligne : choisir son format et sa mise</h2>
+<p>Avant de rejoindre une table, on choisit deux choses :</p>
+<ul>
+<li><strong>Le nombre de joueurs</strong> : 3, 4 ou 5. À 4, l'équilibre est parfait ; à 5, le jeu devient un jeu d'alliances, expliqué dans <a href="jeu-de-tarot-a-5.html">le guide du tarot à 5</a>.</li>
+<li><strong>La mise</strong> : 200, 500, 1 000 ou 2 000 jetons. Vous êtes placé avec des joueurs du même format et de la même mise.</li>
+</ul>
+<p>Les jetons n'ont aucune valeur en argent : ils servent seulement à jouer. Le compte en reçoit 5 000 à sa création, puis un bonus chaque jour de connexion.</p>
+</section>
+
+<section id="salon">
+<h2>Le salon privé : le tarot en ligne entre amis</h2>
+<p>Pour retrouver ses partenaires habituels, le salon privé se crée depuis la messagerie ou le profil d'un ami, sans code à partager. Les invités ont 90 secondes pour s'asseoir ; une place restée vide est tenue par l'ordinateur, et la partie démarre quand même. Le déroulement d'une partie à plusieurs est détaillé dans <a href="jeu-de-tarot-multijoueur.html">le jeu de tarot multijoueur</a>.</p>
+</section>
+
+<section id="tournoi">
+<h2>Le tournoi du week-end</h2>
+<p>Le pass coûte 200 jetons et vaut pour tout le week-end, à raison de trois parties par jour :</p>
+<ol>
+<li><strong>Vendredi, qualifications</strong> : ouvertes à tous, elles fixent votre catégorie de couleur.</li>
+<li><strong>Samedi, la Grande Compétition</strong> : un podium par couleur.</li>
+<li><strong>Dimanche, le Tournoi Final</strong> : au-delà de 50 classés sur un podium, les lots passent à 15 000, 10 000 et 5 000 jetons.</li>
+</ol>
+<p>Les résultats tombent à minuit. Jouer ses trois parties du jour compte beaucoup pour le classement.</p>
+</section>
+
+<section id="rythme">
+<h2>Le rythme d'une table en ligne</h2>
+<p>En ligne, personne n'attend un joueur qui réfléchit trop longtemps. Chaque joueur dispose de 20 secondes pour parler ou jouer sa carte ; au-delà, le jeu passe ou joue une carte autorisée à sa place. Un joueur absent voit son délai réduit à 10 secondes. La partie avance toujours, même si quelqu'un est appelé au téléphone.</p>
+<p>Ce rythme impose de préparer son coup pendant que les autres jouent : compter les atouts tombés, repérer la couleur où le preneur coupe, prévoir son entame.</p>
+</section>
+
+<section id="lire">
+<h2>Lire une donne sans voir les autres joueurs</h2>
+<p>À une vraie table, on observe les visages et les hésitations. En ligne, il ne reste que les cartes, et elles disent beaucoup :</p>
+<ul>
+<li><strong>Les enchères</strong> : un joueur qui passe d'emblée a rarement plus d'un Bout.</li>
+<li><strong>Les défausses</strong> : un défenseur qui jette des cartes basses d'une couleur annonce souvent qu'il n'a plus rien d'utile dedans.</li>
+<li><strong>Les plis chargés</strong> : à cinq, celui qui donne des points au preneur se trahit souvent comme partenaire.</li>
+<li><strong>L'Excuse</strong> : sa place dans la donne renseigne sur la main de celui qui la joue ; voir <a href="jeu-de-tarot-excuse.html">le guide de l'Excuse</a>.</li>
+</ul>
+<p>Le jeu refuse les cartes interdites et calcule chaque score : il n'y a ni renonce ni erreur de feuille de marque. Les illustrations du jeu ont été réalisées avec l'aide de l'IA.</p>
+</section>
+
+<section id="jouer" class="plateformes">
+<h2>Mettre ce guide du jeu de tarot en pratique</h2>
+<p>Le plus simple pour retenir une règle du jeu de tarot, c'est de la voir jouée. Tarot Gothique 2026 applique exactement les règles décrites ici, contre l'IA ou entre amis.</p>
+<div class="grille">
+<article class="carte"><div class="corps"><h3>Navigateur</h3><p>Gratuit, sans téléchargement.</p><a class="btn" href="https://tarot-gothique-2026.com/jouer/">Jouer en ligne</a></div></article>
+<article class="carte"><div class="corps"><h3>Android</h3><p>Disponible gratuitement sur Google Play, pour Android 7.0 et plus.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.clea.tarot">Télécharger sur Google Play</a></div></article>
+<article class="carte"><div class="corps"><h3>Linux</h3><p>Archive gratuite, prête à lancer.</p><a class="btn" href="https://tarot-gothique-2026.com/linux.html">Télécharger</a></div></article>
+<article class="carte"><div class="corps"><h3>Windows</h3><p>9,90 € en paiement unique, 100 000 jetons inclus.</p><a class="btn" href="https://tarot-gothique-2026.com/windows.html">Édition Windows</a></div></article>
+</div>
+<div class="encadre"><p>Une question sur une règle ? Posez-la sur notre <a href="https://discord.gg/PAgE8Y3MSN">serveur Discord</a> : tournois, nouveautés et bonus y sont annoncés en premier.</p></div>
+</section>
+
+<section id="faq">
+<h2>Questions fréquentes</h2>
+<details><summary>Peut-on jouer au tarot en ligne gratuitement ?</summary><p>Oui. Le solo contre l&#x27;ordinateur est gratuit et sans jetons, et les tables en ligne utilisent des jetons offerts chaque jour.</p></details><details><summary>Combien de temps dure une partie de tarot en ligne ?</summary><p>Trois manches dans Tarot Gothique 2026, avec 20 secondes par action et par joueur.</p></details><details><summary>Faut-il un compte pour jouer au tarot en ligne ?</summary><p>Pas pour le solo contre l&#x27;ordinateur. Les tables publiques, le salon privé et le tournoi demandent un compte, créé avec Google ou une adresse e-mail.</p></details><details><summary>Les jetons du tarot en ligne valent-ils de l&#x27;argent ?</summary><p>Non. Ils servent uniquement à jouer et ne peuvent pas être convertis en argent.</p></details>
+</section>
+
+<section id="autres-guides">
+<h2>Les autres guides du jeu de tarot</h2>
+<div class="grille"><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-bouts.html">Les Bouts</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-contrats.html">Les contrats</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-multijoueur.html">Le jeu de tarot multijoueur</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-a-5.html">Le tarot à 5</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></h3></div></article></div>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Tarot Gothique (Cyril Darbost) · <a href="./">Jeu de tarot</a> · <a href="https://tarot-gothique-2026.com/">Site officiel Tarot Gothique 2026</a> · <a href="https://tarot-gothique-2026.com/privacy.html">Confidentialité</a> · <a href="https://discord.gg/PAgE8Y3MSN">Discord</a></p>
+</footer>
+</body>
+</html>
