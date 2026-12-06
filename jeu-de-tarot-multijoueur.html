@@ -18,6 +18,14 @@
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
 :root{--fond:#0e0b14;--carte:#1a1522;--bord:#3a2d46;--or:#d9b45a;--texte:#ece6f2;--doux:#b3a8bf;--lien:#f0cf7a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 Georgia,"Times New Roman",serif}
@@ -26,6 +34,7 @@ header.bandeau{position:relative;min-height:min(62vh,620px);display:flex;align-i
 header.bandeau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
 header.bandeau .titre{position:relative;max-width:1000px;margin:0 auto;padding:32px 16px 40px;width:100%}
 h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.ex-h1 {font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
 .chapo{font-size:1.15rem;max-width:720px;margin:0 0 1.2em}
 .boutons{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;padding:12px 18px;border-radius:6px;background:var(--or);color:#1a1208;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif}
@@ -35,7 +44,9 @@ nav.menu ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0 au
 nav.menu a{text-decoration:none}
 main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
 h2{color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+.ex-h2 {color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
 h3{font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+.ex-h3 {font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
 p,li{color:var(--texte)}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:1em 0}
 .carte{background:var(--carte);border:1px solid var(--bord);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
@@ -69,7 +80,7 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 <img src="images/jeu-de-tarot-faucheuse-table-gothique.webp" width="1024" height="460" alt="Jeu de tarot multijoueur : table gothique réunissant plusieurs joueurs" fetchpriority="high">
 <div class="titre">
 <p class="fil"><a href="./">Jeu de tarot</a> › Guides</p>
-<h1>Le jeu de tarot multijoueur, du premier pli à la feuille de marque</h1>
+<h1 class="ex-h1" data-niv="1">Le jeu de tarot multijoueur, du premier pli à la marque</h1>
 <p class="chapo">Le tarot est un jeu de cartes multijoueur par nature : il se joue à 3, 4 ou 5. Voici comment s'enchaîne une partie à plusieurs, à la maison comme en ligne.</p>
 </div>
 </header>
@@ -84,13 +95,13 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 
 <main>
 <section id="principe">
-<h2>Un jeu de tarot se joue toujours à plusieurs</h2>
+<h2 class="ex-h2" data-niv="2">Un jeu de tarot se joue toujours à plusieurs</h2>
 <p>Le jeu de tarot n'a pas de version à deux joueurs dans les règles courantes : il faut au moins trois personnes autour de la table, et la formule préférée des clubs se joue à quatre. C'est ce qui en fait un vrai <strong>jeu de tarot multijoueur</strong> : à chaque donne, un joueur, le preneur, s'engage contre tous les autres, qui forment la défense. À cinq, le preneur s'allie en secret avec un partenaire.</p>
 <p>Ce duel d'un contre plusieurs change de visage à chaque donne. Celui qui défendait au tour précédent peut prendre au suivant. Personne n'est enfermé dans un camp pour toute la soirée, et c'est ce qui rend le jeu de tarot si vivant à plusieurs.</p>
 </section>
 
 <section id="deroulement">
-<h2>Le déroulement d'une donne de jeu de tarot</h2>
+<h3 class="ex-h2" data-niv="2">Le déroulement d'une donne de jeu de tarot</h3>
 <ol>
 <li><strong>La donne.</strong> Les 78 cartes sont distribuées par paquets de 3, et quelques cartes sont posées à part pour former le chien : 6 à 3 ou 4 joueurs, 3 à 5 joueurs.</li>
 <li><strong>Les enchères.</strong> Chaque joueur parle une fois, en commençant par le voisin du donneur. Il passe ou annonce un contrat plus fort que le précédent : Petite, Garde, Garde sans, Garde contre.</li>
@@ -102,16 +113,16 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 </section>
 
 <section id="partie">
-<h2>D'une donne à une partie complète</h2>
+<div class="ex-h2" data-niv="2">D'une donne à une partie complète</div>
 <p>Une partie de jeu de tarot multijoueur enchaîne plusieurs donnes. Le rôle de donneur tourne d'un joueur à l'autre, si bien que chacun parle à son tour en premier ou en dernier. Parler en dernier est un petit avantage : on connaît déjà les intentions des autres.</p>
 <p>Dans Tarot Gothique 2026, une partie compte trois manches. Le tableau des scores s'affiche ensuite, avec le classement des joueurs de la table.</p>
-<h3>La feuille de marque, toujours à zéro</h3>
+<div class="ex-h3" data-niv="3">La feuille de marque, toujours à zéro</div>
 <p>Le tarot se compte en points qu'un camp paie à l'autre. À la fin d'une donne, ce que gagne le preneur est exactement ce que perdent les défenseurs : la somme des scores d'une table de jeu de tarot fait toujours zéro. C'est un bon moyen de vérifier une feuille de marque tenue à la main.</p>
 <div class="encadre"><p><strong>Exemple à 4 joueurs.</strong> Garde réussie de 6 points : la donne vaut (25 + 6) × 2 = 62. Chaque défenseur perd 62, le preneur gagne 3 × 62 = 186. Total : 186 − 62 − 62 − 62 = 0.</p></div>
 </section>
 
 <section id="savoir-vivre">
-<h2>Le savoir-vivre d'une table de jeu de tarot</h2>
+<h4 class="ex-h2" data-niv="2">Le savoir-vivre d'une table de jeu de tarot</h4>
 <ul>
 <li><strong>On ne commente pas son jeu.</strong> Dire « j'ai le 21 » ou « coupe-moi » pendant la donne fausse la partie. Les seules annonces permises sont les enchères, la poignée et le chelem.</li>
 <li><strong>On joue à son tour, sans traîner.</strong> À plusieurs, chaque minute d'hésitation pèse sur toute la table.</li>
@@ -121,7 +132,7 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 </section>
 
 <section id="table-en-ligne">
-<h2>Table réelle ou table en ligne : ce qui change</h2>
+<h5 class="ex-h2" data-niv="2">Jeu de tarot réel ou en ligne : ce qui change</h5>
 <p>Le jeu de tarot multijoueur en ligne garde les mêmes règles, mais la machine prend en charge les tâches ingrates. Dans Tarot Gothique 2026 :</p>
 <table>
 <thead><tr><th>À la maison</th><th>En ligne dans Tarot Gothique</th></tr></thead>
@@ -137,30 +148,30 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 </section>
 
 <section id="nombre">
-<h2>Combien de joueurs choisir pour un jeu de tarot multijoueur ?</h2>
+<div class="ex-h2" data-niv="2">Combien de joueurs choisir pour un jeu de tarot multijoueur ?</div>
 <p>À <strong>3</strong>, les mains sont longues (24 cartes) et chaque pli compte. À <strong>4</strong>, l'équilibre est parfait : c'est la référence. À <strong>5</strong>, le jeu devient un jeu d'alliances avec l'appel du Roi, détaillé dans notre <a href="jeu-de-tarot-a-5.html">guide du tarot à 5</a>. Les différences de distribution et de poignées sont résumées dans <a href="jeu-de-tarot-3-4-5-joueurs.html">le jeu de tarot à 3, 4 ou 5 joueurs</a>.</p>
 </section>
 
 <section id="jouer" class="plateformes">
-<h2>Mettre ce guide du jeu de tarot en pratique</h2>
+<div class="ex-h2" data-niv="2">Mettre ce guide du jeu de tarot en pratique</div>
 <p>Le plus simple pour retenir une règle du jeu de tarot, c'est de la voir jouée. Tarot Gothique 2026 applique exactement les règles décrites ici, contre l'IA ou entre amis.</p>
 <div class="grille">
-<article class="carte"><div class="corps"><h3>Navigateur</h3><p>Gratuit, sans téléchargement.</p><a class="btn" href="https://tarot-gothique-2026.com/jouer/">Jouer en ligne</a></div></article>
-<article class="carte"><div class="corps"><h3>Android</h3><p>Disponible gratuitement sur Google Play, pour Android 7.0 et plus.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.clea.tarot">Télécharger sur Google Play</a></div></article>
-<article class="carte"><div class="corps"><h3>Linux</h3><p>Archive gratuite, prête à lancer.</p><a class="btn" href="https://tarot-gothique-2026.com/linux.html">Télécharger</a></div></article>
-<article class="carte"><div class="corps"><h3>Windows</h3><p>9,90 € en paiement unique, 100 000 jetons inclus.</p><a class="btn" href="https://tarot-gothique-2026.com/windows.html">Édition Windows</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Navigateur</div><p>Gratuit, sans téléchargement.</p><a class="btn" href="https://tarot-gothique-2026.com/jouer/">Jouer en ligne</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Android</div><p>Disponible gratuitement sur Google Play, pour Android 7.0 et plus.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.clea.tarot">Télécharger sur Google Play</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Linux</div><p>Archive gratuite, prête à lancer.</p><a class="btn" href="https://tarot-gothique-2026.com/linux.html">Télécharger</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Windows</div><p>9,90 € en paiement unique, 100 000 jetons inclus.</p><a class="btn" href="https://tarot-gothique-2026.com/windows.html">Édition Windows</a></div></article>
 </div>
 <div class="encadre"><p>Une question sur une règle ? Posez-la sur notre <a href="https://discord.gg/PAgE8Y3MSN">serveur Discord</a> : tournois, nouveautés et bonus y sont annoncés en premier.</p></div>
 </section>
 
 <section id="faq">
-<h2>Questions fréquentes</h2>
+<h6 class="ex-h2" data-niv="2">Le jeu de tarot à plusieurs en questions</h6>
 <details><summary>Combien faut-il de joueurs pour un jeu de tarot ?</summary><p>Trois au minimum, cinq au maximum. La formule à quatre est la plus répandue.</p></details><details><summary>Combien de manches dure une partie de tarot en ligne dans Tarot Gothique ?</summary><p>Trois manches, suivies du tableau des scores de la table.</p></details><details><summary>Peut-on jouer au tarot multijoueur avec des amis qui n&#x27;ont pas Android ?</summary><p>Oui. Un ami sur navigateur ou sur Linux peut rejoindre la même table qu&#x27;un joueur sur Android.</p></details><details><summary>Que se passe-t-il si un joueur ne joue pas à temps ?</summary><p>Après 20 secondes, le jeu passe ou joue une carte autorisée à sa place, pour que la table continue.</p></details>
 </section>
 
 <section id="autres-guides">
-<h2>Les autres guides du jeu de tarot</h2>
-<div class="grille"><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-bouts.html">Les Bouts</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-contrats.html">Les contrats</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-a-5.html">Le tarot à 5</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-en-ligne.html">Le jeu de tarot en ligne</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-francais.html">Le tarot français, gratuit</a></h3></div></article></div>
+<div class="ex-h2" data-niv="2">Les autres guides du jeu de tarot</div>
+<div class="grille"><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-bouts.html">Les Bouts</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-contrats.html">Les contrats</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-a-5.html">Le tarot à 5</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-en-ligne.html">Le jeu de tarot en ligne</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-francais.html">Le tarot français, gratuit</a></div></div></article></div>
 </section>
 </main>
 

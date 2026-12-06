@@ -18,6 +18,14 @@
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
 :root{--fond:#0e0b14;--carte:#1a1522;--bord:#3a2d46;--or:#d9b45a;--texte:#ece6f2;--doux:#b3a8bf;--lien:#f0cf7a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 Georgia,"Times New Roman",serif}
@@ -26,6 +34,7 @@ header.bandeau{position:relative;min-height:min(62vh,620px);display:flex;align-i
 header.bandeau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
 header.bandeau .titre{position:relative;max-width:1000px;margin:0 auto;padding:32px 16px 40px;width:100%}
 h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.ex-h1 {font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
 .chapo{font-size:1.15rem;max-width:720px;margin:0 0 1.2em}
 .boutons{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;padding:12px 18px;border-radius:6px;background:var(--or);color:#1a1208;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif}
@@ -35,7 +44,9 @@ nav.menu ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0 au
 nav.menu a{text-decoration:none}
 main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
 h2{color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+.ex-h2 {color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
 h3{font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+.ex-h3 {font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
 p,li{color:var(--texte)}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:1em 0}
 .carte{background:var(--carte);border:1px solid var(--bord);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
@@ -69,7 +80,7 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 <img src="images/jeu-de-tarot-garde-a-cinq-joueurs.webp" width="1024" height="460" alt="Tarot à 5 joueurs : table gothique pendant l&#x27;appel du Roi" fetchpriority="high">
 <div class="titre">
 <p class="fil"><a href="./">Jeu de tarot</a> › Guides</p>
-<h1>Le tarot à 5 joueurs</h1>
+<h1 class="ex-h1" data-niv="1">Le jeu de tarot à 5 joueurs</h1>
 <p class="chapo">Quinze cartes en main, trois au chien et un partenaire que personne ne connaît : le tarot à 5 est la variante la plus sociale du jeu de tarot.</p>
 </div>
 </header>
@@ -84,13 +95,13 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 
 <main>
 <section id="distribution-5">
-<h2>La distribution du tarot à 5</h2>
+<h2 class="ex-h2" data-niv="2">La distribution du jeu de tarot à 5</h2>
 <p>Au tarot à 5, chaque joueur reçoit <strong>15 cartes</strong> et le chien n'en compte que <strong>3</strong>. Le jeu de tarot se distribue par paquets de 3, et les cartes du chien sont posées une à une au fil de la donne. Les mains sont plus courtes qu'à 4 (18 cartes) : une couleur longue de cinq cartes y est déjà une force.</p>
 <p>Les enchères restent les mêmes : Petite (× 1), Garde (× 2), Garde sans (× 4), Garde contre (× 6). Sur une Petite ou une Garde, le preneur prend le chien puis écarte 3 cartes, sans Roi ni Bout.</p>
 </section>
 
 <section id="appel">
-<h2>L'appel du Roi, cœur du tarot à 5</h2>
+<h3 class="ex-h2" data-niv="2">L'appel du Roi, cœur du jeu de tarot à 5</h3>
 <p>Juste après les enchères, le preneur nomme une couleur : cœur, carreau, pique ou trèfle. Le joueur qui détient le <strong>Roi de cette couleur</strong> devient son partenaire pour la donne. Il ne se signale pas : il joue en silence jusqu'au moment où le Roi tombe sur la table. Avant cela, personne ne connaît les camps, pas même le preneur.</p>
 <ul>
 <li><strong>Le Roi appelé est au chien.</strong> Le preneur le récupère en prenant le chien et joue seul contre quatre.</li>
@@ -101,7 +112,7 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 </section>
 
 <section id="seuils-5">
-<h2>Les points à faire au tarot à 5</h2>
+<h4 class="ex-h2" data-niv="2">Les points à faire au jeu de tarot à 5</h4>
 <p>Les seuils sont ceux de tout jeu de tarot, mais ils se calculent sur le <strong>camp entier</strong> : les Bouts et les points du partenaire s'ajoutent à ceux du preneur.</p>
 <table>
 <thead><tr><th>Bouts du camp du preneur</th><th>Points à réaliser</th></tr></thead>
@@ -115,7 +126,7 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 </section>
 
 <section id="partage">
-<h2>Le partage des points au tarot à 5</h2>
+<div class="ex-h2" data-niv="2">Le partage des points au tarot à 5</div>
 <p>La valeur d'une donne se calcule comme d'habitude : (25 + écart au seuil + Petit au bout éventuel) × multiplicateur, plus les primes de poignée et de chelem. Elle se partage ensuite ainsi :</p>
 <table>
 <thead><tr><th>Joueur</th><th>Avec un partenaire</th><th>Preneur seul</th></tr></thead>
@@ -129,24 +140,24 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 </section>
 
 <section id="poignees-5">
-<h2>Poignées, Petit au bout et chelem à 5</h2>
+<h5 class="ex-h2" data-niv="2">Poignées, Petit au bout et chelem au jeu de tarot à 5</h5>
 <p>Avec 15 cartes seulement, il faut moins d'atouts pour une poignée : <strong>8</strong> pour une simple, <strong>10</strong> pour une double, <strong>13</strong> pour une triple. La prime vaut 20, 30 ou 40 points ; elle n'est pas multipliée et va au camp qui gagne la donne. Le Petit au bout vaut 10 points multipliés par le contrat. Un chelem annoncé et réussi rapporte 400 points, un chelem réussi sans annonce 200, un chelem annoncé et manqué coûte 200.</p>
 </section>
 
 <section id="conseils-5">
-<h2>Bien jouer le tarot à 5</h2>
-<h3>Pour le preneur</h3>
+<div class="ex-h2" data-niv="2">Bien jouer le tarot à 5</div>
+<div class="ex-h3" data-niv="3">Pour le preneur</div>
 <ul>
 <li>N'appelez pas un Roi dans une couleur où vous n'avez aucune carte : vous seriez obligé de couper le Roi de votre propre partenaire.</li>
 <li>Ne videz pas la couleur appelée à l'écart, pour la même raison.</li>
 <li>Avec dix atouts et deux Rois, jouer seul peut rapporter gros : quatre parts au lieu de deux.</li>
 </ul>
-<h3>Pour le partenaire</h3>
+<div class="ex-h3" data-niv="3">Pour le partenaire</div>
 <ul>
 <li>Restez discret : tant que le Roi n'est pas tombé, la défense ne sait pas où frapper.</li>
 <li>Chargez les plis du preneur avec vos figures quand il est sûr de les remporter.</li>
 </ul>
-<h3>Pour la défense</h3>
+<div class="ex-h3" data-niv="3">Pour la défense</div>
 <ul>
 <li>Observez qui charge les plis du preneur : c'est souvent l'appelé qui se trahit.</li>
 <li>Jouez la couleur appelée dès que c'est permis, pour forcer le partenaire à sortir.</li>
@@ -154,25 +165,25 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 </section>
 
 <section id="jouer" class="plateformes">
-<h2>Mettre ce guide du jeu de tarot en pratique</h2>
+<div class="ex-h2" data-niv="2">Mettre ce guide du jeu de tarot en pratique</div>
 <p>Le plus simple pour retenir une règle du jeu de tarot, c'est de la voir jouée. Tarot Gothique 2026 applique exactement les règles décrites ici, contre l'IA ou entre amis.</p>
 <div class="grille">
-<article class="carte"><div class="corps"><h3>Navigateur</h3><p>Gratuit, sans téléchargement.</p><a class="btn" href="https://tarot-gothique-2026.com/jouer/">Jouer en ligne</a></div></article>
-<article class="carte"><div class="corps"><h3>Android</h3><p>Disponible gratuitement sur Google Play, pour Android 7.0 et plus.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.clea.tarot">Télécharger sur Google Play</a></div></article>
-<article class="carte"><div class="corps"><h3>Linux</h3><p>Archive gratuite, prête à lancer.</p><a class="btn" href="https://tarot-gothique-2026.com/linux.html">Télécharger</a></div></article>
-<article class="carte"><div class="corps"><h3>Windows</h3><p>9,90 € en paiement unique, 100 000 jetons inclus.</p><a class="btn" href="https://tarot-gothique-2026.com/windows.html">Édition Windows</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Navigateur</div><p>Gratuit, sans téléchargement.</p><a class="btn" href="https://tarot-gothique-2026.com/jouer/">Jouer en ligne</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Android</div><p>Disponible gratuitement sur Google Play, pour Android 7.0 et plus.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.clea.tarot">Télécharger sur Google Play</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Linux</div><p>Archive gratuite, prête à lancer.</p><a class="btn" href="https://tarot-gothique-2026.com/linux.html">Télécharger</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Windows</div><p>9,90 € en paiement unique, 100 000 jetons inclus.</p><a class="btn" href="https://tarot-gothique-2026.com/windows.html">Édition Windows</a></div></article>
 </div>
 <div class="encadre"><p>Une question sur une règle ? Posez-la sur notre <a href="https://discord.gg/PAgE8Y3MSN">serveur Discord</a> : tournois, nouveautés et bonus y sont annoncés en premier.</p></div>
 </section>
 
 <section id="faq">
-<h2>Questions fréquentes</h2>
+<h6 class="ex-h2" data-niv="2">Le jeu de tarot à 5 joueurs en questions</h6>
 <details><summary>Combien de cartes a-t-on au tarot à 5 ?</summary><p>15 cartes par joueur, et 3 cartes au chien.</p></details><details><summary>Comment se partagent les points au tarot à 5 ?</summary><p>Le preneur prend 2 parts, son partenaire 1, chaque défenseur paie 1 part. Seul, le preneur prend 4 parts.</p></details><details><summary>Que se passe-t-il si le Roi appelé est dans le chien ?</summary><p>Le preneur le récupère avec le chien et joue seul contre les quatre autres joueurs.</p></details><details><summary>Combien d&#x27;atouts pour une poignée au tarot à 5 ?</summary><p>8 atouts pour une simple, 10 pour une double, 13 pour une triple.</p></details>
 </section>
 
 <section id="autres-guides">
-<h2>Les autres guides du jeu de tarot</h2>
-<div class="grille"><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-bouts.html">Les Bouts</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-contrats.html">Les contrats</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-multijoueur.html">Le jeu de tarot multijoueur</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-en-ligne.html">Le jeu de tarot en ligne</a></h3></div></article><article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-francais.html">Le tarot français, gratuit</a></h3></div></article></div>
+<div class="ex-h2" data-niv="2">Les autres guides du jeu de tarot</div>
+<div class="grille"><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-bouts.html">Les Bouts</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-contrats.html">Les contrats</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-multijoueur.html">Le jeu de tarot multijoueur</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-en-ligne.html">Le jeu de tarot en ligne</a></div></div></article><article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-francais.html">Le tarot français, gratuit</a></div></div></article></div>
 </section>
 </main>
 

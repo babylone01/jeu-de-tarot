@@ -19,6 +19,14 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" as="image" href="images/jeu-de-tarot-faucheuse-table-gothique.webp" fetchpriority="high">
 <style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
 :root{--fond:#0e0b14;--carte:#1a1522;--bord:#3a2d46;--or:#d9b45a;--texte:#ece6f2;--doux:#b3a8bf;--lien:#f0cf7a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 Georgia,"Times New Roman",serif}
@@ -27,6 +35,7 @@ header.bandeau{position:relative;min-height:min(62vh,620px);display:flex;align-i
 header.bandeau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
 header.bandeau .titre{position:relative;max-width:1000px;margin:0 auto;padding:32px 16px 40px;width:100%}
 h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.ex-h1 {font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
 .chapo{font-size:1.15rem;max-width:720px;margin:0 0 1.2em}
 .boutons{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;padding:12px 18px;border-radius:6px;background:var(--or);color:#1a1208;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif}
@@ -36,7 +45,9 @@ nav.menu ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0 au
 nav.menu a{text-decoration:none}
 main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
 h2{color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+.ex-h2 {color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
 h3{font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+.ex-h3 {font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
 p,li{color:var(--texte)}
 .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:1em 0}
 .carte{background:var(--carte);border:1px solid var(--bord);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
@@ -78,7 +89,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 <header class="bandeau">
 <img src="images/jeu-de-tarot-faucheuse-table-gothique.webp" width="1920" height="1080" alt="Jeu de tarot : cartes de tarot étalées sur une table gothique, sous le regard de la Faucheuse">
 <div class="titre">
-<h1>Jeu de tarot : apprendre, jouer et progresser</h1>
+<h1 class="ex-h1" data-niv="1">Jeu de tarot</h1>
 <p class="chapo">Le jeu de tarot français à 3, 4 ou 5 joueurs, expliqué pas à pas et jouable gratuitement : dans votre navigateur, sur mobile, sur Linux ou sur Windows.</p>
 <div class="boutons">
 <a class="badge-play" href="https://play.google.com/store/apps/details?id=com.clea.tarot" rel="noopener" aria-label="Disponible sur Google Play : télécharger Tarot Gothique"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>DISPONIBLE SUR</small><strong>Google Play</strong></span></a>
@@ -103,48 +114,48 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 
 <main>
 <section id="decouvrir">
-<h2>Le jeu de tarot, un classique français toujours vivant</h2>
+<h2 class="ex-h2" data-niv="2">Le jeu de tarot, un classique français toujours vivant</h2>
 <p>Le jeu de tarot est l'un des jeux de cartes les plus pratiqués en France. On le joue en famille, au club, au café, et de plus en plus sur écran. Le charme du jeu de tarot tient à un mélange rare : la chance de la donne compte, mais la réflexion compte davantage. Chaque partie de jeu de tarot demande de lire le jeu des autres, de compter les atouts tombés et de choisir le bon moment pour prendre un risque.</p>
 <p>Ce site rassemble l'essentiel pour bien démarrer : les règles du jeu de tarot, la valeur des cartes, les contrats, le calcul des points et les conseils qui font progresser. Il présente aussi Tarot Gothique 2026, un jeu de tarot gratuit dans une ambiance sombre et soignée, que vous pouvez lancer tout de suite pour mettre la théorie en pratique. Que vous découvriez le jeu de tarot ou que vous y jouiez depuis des années, vous y trouverez de quoi affiner votre jeu.</p>
 
 <div class="grille">
 <article class="carte">
 <img src="images/jeu-de-tarot-plis-et-atouts.webp" width="1024" height="460" loading="lazy" alt="Jeu de tarot - règles : un pli d'atouts posé au centre de la table">
-<div class="corps"><h3>Jeu de tarot - règles</h3><p>Distribution, enchères, chien, écart et jeu de la carte : le déroulement complet d'une donne, sans jargon inutile.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - règles</div><p>Distribution, enchères, chien, écart et jeu de la carte : le déroulement complet d'une donne, sans jargon inutile.</p></div>
 </article>
 <article class="carte">
 <img src="images/jeu-de-tarot-gothique-carte-faucheuse.webp" width="1024" height="460" loading="lazy" alt="Jeu de tarot - cartes : la Faucheuse tenant des cartes de tarot">
-<div class="corps"><h3>Jeu de tarot - cartes</h3><p>Les 78 cartes, les trois Bouts, les figures et leur valeur au moment de compter les plis.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - cartes</div><p>Les 78 cartes, les trois Bouts, les figures et leur valeur au moment de compter les plis.</p></div>
 </article>
 <article class="carte">
 <img src="images/jeu-de-tarot-en-ligne-garde-sans.webp" width="1600" height="720" loading="lazy" alt="Jeu de tarot - contrats : une Garde sans en cours de partie">
-<div class="corps"><h3>Jeu de tarot - contrats</h3><p>Petite, Garde, Garde sans, Garde contre : ce que chaque annonce change au chien et au score.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - contrats</div><p>Petite, Garde, Garde sans, Garde contre : ce que chaque annonce change au chien et au score.</p></div>
 </article>
 <article class="carte">
 <img src="images/jeu-de-tarot-calcul-des-points.webp" width="1024" height="460" loading="lazy" alt="Jeu de tarot - points : feuille de marque en fin de manche">
-<div class="corps"><h3>Jeu de tarot - points</h3><p>Seuils selon les Bouts, écart, multiplicateur, primes : le calcul d'une donne expliqué avec un exemple.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - points</div><p>Seuils selon les Bouts, écart, multiplicateur, primes : le calcul d'une donne expliqué avec un exemple.</p></div>
 </article>
 <article class="carte">
 <img src="images/jeu-de-tarot-garde-a-cinq-joueurs.webp" width="1600" height="720" loading="lazy" alt="Jeu de tarot - 5 joueurs : une Garde avec appel du roi">
-<div class="corps"><h3>Jeu de tarot - à 5 joueurs</h3><p>L'appel du roi, le partenaire secret et la répartition des points quand la table est complète.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - à 5 joueurs</div><p>L'appel du roi, le partenaire secret et la répartition des points quand la table est complète.</p></div>
 </article>
 <article class="carte">
 <img src="images/jeu-de-tarot-application-menu.webp" width="1600" height="720" loading="lazy" alt="Jeu de tarot - application : menu principal hors ligne et en ligne">
-<div class="corps"><h3>Jeu de tarot - application</h3><p>Votre jeu de tarot hors ligne contre l'IA ou en ligne contre de vrais joueurs, avec un tutoriel pour la première donne.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - application</div><p>Votre jeu de tarot hors ligne contre l'IA ou en ligne contre de vrais joueurs, avec un tutoriel pour la première donne.</p></div>
 </article>
 <article class="carte">
 <img src="images/jeu-de-tarot-tournoi-du-week-end.webp" width="1024" height="460" loading="lazy" alt="Jeu de tarot - en ligne : écran du tournoi du week-end">
-<div class="corps"><h3>Jeu de tarot - en ligne</h3><p>Tables publiques, salon privé entre amis et tournoi du week-end avec classement.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - en ligne</div><p>Tables publiques, salon privé entre amis et tournoi du week-end avec classement.</p></div>
 </article>
 <article class="carte">
 <img src="images/jeu-de-tarot-faucheuse-table-gothique.webp" width="1920" height="1080" loading="lazy" alt="Jeu de tarot - mobile : ambiance gothique sur smartphone et tablette">
-<div class="corps"><h3>Jeu de tarot - mobile</h3><p>Un jeu de tarot pensé pour le pouce, en portrait comme en paysage, sur téléphone et tablette.</p></div>
+<div class="corps"><div class="ex-h3" data-niv="3">Jeu de tarot - mobile</div><p>Un jeu de tarot pensé pour le pouce, en portrait comme en paysage, sur téléphone et tablette.</p></div>
 </article>
 </div>
 </section>
 
 <section id="regles">
-<h2>Les règles du jeu de tarot en cinq étapes</h2>
+<h3 class="ex-h2" data-niv="2">Les règles du jeu de tarot en cinq étapes</h3>
 <p>Une donne de jeu de tarot suit toujours le même fil. Une fois ces cinq étapes du jeu de tarot comprises, le reste devient une affaire de pratique.</p>
 <ol>
 <li><strong>La distribution.</strong> Dans le jeu de tarot, tout dépend du nombre de joueurs. À 4 joueurs, chacun reçoit 18 cartes et 6 cartes forment le chien. À 3 joueurs, chacun en reçoit 24 et le chien compte aussi 6 cartes. À 5 joueurs, chacun en reçoit 15 et le chien n'en garde que 3.</li>
@@ -163,7 +174,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 </section>
 
 <section id="cartes">
-<h2>Les cartes du jeu de tarot et leur valeur</h2>
+<div class="ex-h2" data-niv="2">Les cartes du jeu de tarot et leur valeur</div>
 <p>Un jeu de tarot compte 78 cartes : 56 cartes de couleur (cœur, carreau, trèfle, pique, avec quatre figures chacune), 21 atouts numérotés et l'Excuse. Dans le jeu de tarot, trois cartes ont un rôle à part : le Petit (l'atout 1), le 21 d'atout et l'Excuse. On les appelle les Bouts, et ce sont elles qui fixent la difficulté du contrat.</p>
 <table>
 <thead><tr><th>Carte</th><th>Valeur</th></tr></thead>
@@ -180,7 +191,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 </section>
 
 <section id="contrats">
-<h2>Les contrats du jeu de tarot</h2>
+<h4 class="ex-h2" data-niv="2">Contrats et enchères du jeu de tarot</h4>
 <p>Au jeu de tarot, le contrat annoncé pendant les enchères fixe deux choses : ce que devient le chien, et par combien on multiplie le résultat de la donne. Plus l'annonce est haute, plus le gain est fort… et plus la chute coûte cher. Bien choisir son contrat est sans doute la compétence la plus utile du jeu de tarot.</p>
 <table>
 <thead><tr><th>Contrat</th><th>Le chien</th><th>Multiplicateur</th></tr></thead>
@@ -191,18 +202,18 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 <tr><td>Garde contre</td><td>Non retourné, compté pour la défense</td><td>× 6</td></tr>
 </tbody>
 </table>
-<h3>Le jeu de tarot à 5 joueurs et l'appel du roi</h3>
+<div class="ex-h3" data-niv="3">Le jeu de tarot à 5 joueurs et l'appel du roi</div>
 <p>À cinq, le preneur ne joue pas seul : après les enchères, il appelle un roi. Celui qui détient ce roi devient son partenaire, sans le dire. Personne ne connaît les équipes avant que le roi soit joué : c'est ce qui rend le jeu de tarot à cinq si passionnant dès les premiers plis. Si le preneur détient lui-même le roi qu'il appelle, il joue seul contre quatre.</p>
 </section>
 
 <section id="points">
-<h2>Compter les points d'une donne de jeu de tarot</h2>
+<h5 class="ex-h2" data-niv="2">Compter les points d'une donne de jeu de tarot</h5>
 <p>À la fin d'une donne de jeu de tarot, le preneur additionne les points de ses plis, écart compris (et ceux de son partenaire à 5 joueurs). Il compare ce total au seuil fixé par ses Bouts : 56 points sans Bout, 51 avec un, 41 avec deux et 36 avec les trois. La différence entre son total et le seuil s'appelle l'écart.</p>
 <p>La donne vaut alors <strong>(25 + écart) × multiplicateur du contrat</strong>. Le Petit au bout ajoute 10 points avant la multiplication pour le camp qui remporte le dernier pli avec le Petit.</p>
 <div class="encadre">
 <p><strong>Exemple à 4 joueurs.</strong> Le preneur annonce une Garde, remporte 2 Bouts et totalise 47 points. Avec deux Bouts, il lui en fallait 41 : l'écart est de 6. La donne vaut (25 + 6) × 2 = 62 points. Chaque défenseur perd 62 points et le preneur en gagne 186.</p>
 </div>
-<h3>Poignées et chelem</h3>
+<div class="ex-h3" data-niv="3">Poignées et chelem</div>
 <p>Au jeu de tarot, un joueur riche en atouts peut les montrer avant de jouer sa première carte : c'est la poignée. Il en faut 10 pour une simple à 4 joueurs (13 pour une double, 15 pour une triple), 13, 15 et 18 à 3 joueurs, 8, 10 et 13 à 5 joueurs, l'Excuse comptant comme un atout. La prime vaut 20, 30 ou 40 points, n'est pas multipliée et revient au camp qui gagne la donne. Le chelem, enfin, consiste à remporter tous les plis : 400 points s'il est annoncé et réussi, 200 s'il est réalisé sans annonce, et 200 points de pénalité s'il est annoncé puis manqué.</p>
 <figure>
 <img src="images/jeu-de-tarot-calcul-des-points.webp" width="1024" height="460" loading="lazy" alt="Jeu de tarot : tableau des scores calculé automatiquement en fin de manche">
@@ -211,7 +222,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 </section>
 
 <section id="conseils">
-<h2>Trois conseils pour progresser au jeu de tarot</h2>
+<div class="ex-h2" data-niv="2">Trois conseils pour progresser au jeu de tarot</div>
 <ul>
 <li><strong>Comptez les atouts.</strong> Le jeu de tarot en contient 21. Savoir combien sont déjà tombés vous dit si votre petit atout est en danger ou s'il peut mener le Petit au bout.</li>
 <li><strong>Ne prenez pas sur un coup de cœur.</strong> Un Bout, quelques gros atouts et une coupe franche valent mieux que trois rois isolés.</li>
@@ -221,23 +232,23 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 </section>
 
 <section id="guides">
-<h2>Les guides du jeu de tarot</h2>
+<div class="ex-h2" data-niv="2">Les guides du jeu de tarot</div>
 <p>Pour aller plus loin, chaque point délicat du jeu de tarot a son guide détaillé, avec des exemples chiffrés.</p>
 <div class="grille">
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-bouts.html">Jeu de tarot - les Bouts</a></h3><p>Petit, 21 et Excuse : seuils de points, Petit au bout, réflexes.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-excuse.html">Jeu de tarot - l'Excuse</a></h3><p>Quand la jouer, à qui elle revient, le piège du dernier pli.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-contrats.html">Jeu de tarot - les contrats</a></h3><p>Enchères, chien, écart et calcul des points pour chaque contrat.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-3-4-5-joueurs.html">Jeu de tarot - à 3, 4 ou 5</a></h3><p>Distribution, poignées, appel du Roi et partage des points.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-multijoueur.html">Jeu de tarot - multijoueur</a></h3><p>Déroulement d'une partie à plusieurs, feuille de marque, table réelle ou en ligne.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-a-5.html">Jeu de tarot - le tarot à 5</a></h3><p>Appel du Roi, partenaire secret, poignées et partage des points à cinq.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-gratuit.html">Jeu de tarot gratuit</a></h3><p>Le matériel, la feuille de marque à tenir soi-même et le jeu sur écran sans rien payer.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-en-ligne.html">Jeu de tarot en ligne</a></h3><p>Solo, tables publiques, salon privé et tournoi : les quatre façons de jouer en ligne.</p></div></article>
-<article class="carte"><div class="corps"><h3><a href="jeu-de-tarot-francais.html">Tarot français gratuit</a></h3><p>Les 78 cartes, la donne, les enchères, l'écart et le jeu de la carte : l'essentiel pour commencer.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-bouts.html">Jeu de tarot - les Bouts</a></div><p>Petit, 21 et Excuse : seuils de points, Petit au bout, réflexes.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-excuse.html">Jeu de tarot - l'Excuse</a></div><p>Quand la jouer, à qui elle revient, le piège du dernier pli.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-contrats.html">Jeu de tarot - les contrats</a></div><p>Enchères, chien, écart et calcul des points pour chaque contrat.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-3-4-5-joueurs.html">Jeu de tarot - à 3, 4 ou 5</a></div><p>Distribution, poignées, appel du Roi et partage des points.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-multijoueur.html">Jeu de tarot - multijoueur</a></div><p>Déroulement d'une partie à plusieurs, feuille de marque, table réelle ou en ligne.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-a-5.html">Jeu de tarot - le tarot à 5</a></div><p>Appel du Roi, partenaire secret, poignées et partage des points à cinq.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-gratuit.html">Jeu de tarot gratuit</a></div><p>Le matériel, la feuille de marque à tenir soi-même et le jeu sur écran sans rien payer.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-en-ligne.html">Jeu de tarot en ligne</a></div><p>Solo, tables publiques, salon privé et tournoi : les quatre façons de jouer en ligne.</p></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3"><a href="jeu-de-tarot-francais.html">Tarot français gratuit</a></div><p>Les 78 cartes, la donne, les enchères, l'écart et le jeu de la carte : l'essentiel pour commencer.</p></div></article>
 </div>
 </section>
 
 <section id="gratuit">
-<h2>Jeu de tarot gratuit : ce qui est offert</h2>
+<div class="ex-h2" data-niv="2">Jeu de tarot gratuit : ce qui est offert</div>
 <p>Tarot Gothique 2026 est un jeu de tarot gratuit, et il est facile de savoir ce qui l'est exactement.</p>
 <ul>
 <li><strong>Le solo contre l'IA</strong> : gratuit, sans compte ni jetons, à 3, 4 ou 5 joueurs. Une connexion Internet reste nécessaire pour lancer la partie.</li>
@@ -249,13 +260,13 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 </section>
 
 <section id="telecharger" class="plateformes">
-<h2>Jouer au jeu de tarot sur la plateforme de votre choix</h2>
+<div class="ex-h2" data-niv="2">Jouer au jeu de tarot sur la plateforme de votre choix</div>
 <p>Tarot Gothique 2026 propose le même jeu de tarot partout. Votre jeu de tarot et vos progrès suivent votre compte d'un appareil à l'autre.</p>
 <div class="grille">
-<article class="carte"><div class="corps"><h3>Navigateur</h3><p>Le jeu de tarot sans téléchargement ni inscription pour jouer contre l'IA. Gratuit.</p><a class="btn" href="https://tarot-gothique-2026.com/jouer/">Jouer en ligne</a></div></article>
-<article class="carte"><div class="corps"><h3>Android</h3><p>L'application de jeu de tarot pour smartphone et tablette, disponible gratuitement sur Google Play, pour Android 7.0 et plus.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.clea.tarot">Voir sur Google Play</a></div></article>
-<article class="carte"><div class="corps"><h3>Linux</h3><p>Une archive à décompresser, prête à lancer sur la plupart des distributions. Gratuit.</p><a class="btn" href="https://tarot-gothique-2026.com/linux.html">Télécharger pour Linux</a></div></article>
-<article class="carte"><div class="corps"><h3>Windows</h3><p>L'édition complète du jeu de tarot pour PC : 9,90 € en paiement unique, sans abonnement.</p><a class="btn" href="https://tarot-gothique-2026.com/windows.html">Voir l'édition Windows</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Navigateur</div><p>Le jeu de tarot sans téléchargement ni inscription pour jouer contre l'IA. Gratuit.</p><a class="btn" href="https://tarot-gothique-2026.com/jouer/">Jouer en ligne</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Android</div><p>L'application de jeu de tarot pour smartphone et tablette, disponible gratuitement sur Google Play, pour Android 7.0 et plus.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.clea.tarot">Voir sur Google Play</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Linux</div><p>Une archive à décompresser, prête à lancer sur la plupart des distributions. Gratuit.</p><a class="btn" href="https://tarot-gothique-2026.com/linux.html">Télécharger pour Linux</a></div></article>
+<article class="carte"><div class="corps"><div class="ex-h3" data-niv="3">Windows</div><p>L'édition complète du jeu de tarot pour PC : 9,90 € en paiement unique, sans abonnement.</p><a class="btn" href="https://tarot-gothique-2026.com/windows.html">Voir l'édition Windows</a></div></article>
 </div>
 <div class="encadre">
 <p><strong>Offres du moment.</strong> L'édition Windows inclut 100 000 jetons pour le mode en ligne. Sur toutes les plateformes, un bonus quotidien vous attend à chaque connexion. Les annonces de tournois de jeu de tarot et les nouveautés sont publiées en premier sur notre <a href="https://discord.gg/PAgE8Y3MSN">serveur Discord</a>, où vous pouvez aussi trouver des partenaires de jeu et signaler un bug.</p>
@@ -263,7 +274,7 @@ footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-u
 </section>
 
 <section id="faq">
-<h2>Questions fréquentes sur le jeu de tarot</h2>
+<h6 class="ex-h2" data-niv="2">Questions fréquentes sur le jeu de tarot</h6>
 <details><summary>Le jeu de tarot est-il gratuit ?</summary><p>Oui. Les versions navigateur, Android et Linux sont gratuites, et les parties de jeu de tarot en solo contre l'IA ne demandent ni compte ni jetons. L'édition Windows coûte 9,90 € en paiement unique. La boutique intégrée est facultative : elle vend des jetons et des éléments de décor (dos de cartes, tapis).</p></details>
 <details><summary>Combien de joueurs faut-il pour un jeu de tarot ?</summary><p>Une partie de jeu de tarot se joue à 3, 4 ou 5 joueurs. Si vous êtes moins nombreux, l'IA complète la table.</p></details>
 <details><summary>Combien de points faut-il pour gagner au tarot ?</summary><p>Le preneur doit réunir 56 points sans Bout, 51 avec un Bout, 41 avec deux Bouts et 36 avec les trois Bouts.</p></details>
