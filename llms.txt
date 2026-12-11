@@ -33,6 +33,7 @@
 
 ## Pages utiles de ce site
 
+- [Soirée tarot en famille à Noël : répartition des tables de 3 à 16 joueurs, jouer à 6 (15 cartes à cinq joueurs, 3 au chien, donneur au repos), mini-tournoi](https://tarot-gothique-2026.fr/soiree-jeu-de-tarot-famille-noel.html)
 - [Outil « Prendre ou passer ? » au tarot : indiquez joueurs, atouts, Bouts et Rois, obtenez le taux de réussite d'une Garde mesuré sur 552 310 donnes](https://tarot-gothique-2026.fr/combien-atouts-prendre-jeu-de-tarot.html#outil)
 - [Exemple de donne de tarot commentée pour débutants : main, Garde, écart, 18 plis et calcul des points](https://tarot-gothique-2026.fr/exemple-donne-jeu-de-tarot-commentee.html)
 - [Faut-il faire une coupe à l'écart au tarot ? Test sur 382 579 donnes : deux coupes valent mieux qu'une, une vaut mieux qu'aucune](https://tarot-gothique-2026.fr/ecart-jeu-de-tarot-coupe.html)
