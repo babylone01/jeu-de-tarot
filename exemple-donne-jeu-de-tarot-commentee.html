@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemple de donne de tarot commentée, pli par pli</title>
+<meta name="description" content="Apprendre le jeu de tarot avec un exemple complet à 4 joueurs : la main, l'enchère, l'écart, les 18 plis expliqués et le calcul des points.">
+<link rel="canonical" href="https://tarot-gothique-2026.fr/exemple-donne-jeu-de-tarot-commentee.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Exemple de donne de tarot commentée, pli par pli">
+<meta property="og:description" content="Apprendre le jeu de tarot avec un exemple complet à 4 joueurs : la main, l'enchère, l'écart, les 18 plis expliqués et le calcul des points.">
+<meta property="og:url" content="https://tarot-gothique-2026.fr/exemple-donne-jeu-de-tarot-commentee.html">
+<meta property="og:image" content="https://tarot-gothique-2026.fr/images/jeu-de-tarot-en-ligne-garde-sans.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
+:root{--fond:#0e0b14;--carte:#1a1522;--bord:#3a2d46;--or:#d9b45a;--texte:#ece6f2;--doux:#b3a8bf;--lien:#f0cf7a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 Georgia,"Times New Roman",serif}
+a{color:var(--lien)}
+header.bandeau{position:relative;min-height:min(62vh,620px);display:flex;align-items:flex-end;background:#000}
+header.bandeau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+header.bandeau .titre{position:relative;max-width:1000px;margin:0 auto;padding:32px 16px 40px;width:100%}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.ex-h1 {font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.chapo{font-size:1.15rem;max-width:720px;margin:0 0 1.2em}
+.boutons{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 18px;border-radius:6px;background:var(--or);color:#1a1208;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif}
+.btn.sec{background:transparent;color:var(--or);border:1px solid var(--or)}
+nav.menu{background:#130f1a;border-bottom:1px solid var(--bord);font-family:system-ui,sans-serif;font-size:.95rem}
+nav.menu ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0 auto;padding:10px 16px;max-width:1000px}
+nav.menu a{text-decoration:none}
+main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
+h2{color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+.ex-h2 {color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+h3{font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+.ex-h3 {font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+p,li{color:var(--texte)}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:1em 0}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.carte img{width:100%;height:auto;aspect-ratio:1024/460;object-fit:cover;display:block}
+.carte .corps{padding:14px 16px 16px}
+.carte p{margin:0;color:var(--doux);font-size:.97rem}
+figure{margin:1.4em 0}
+figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--bord)}
+figcaption{color:var(--doux);font-size:.9rem;margin-top:6px}
+table{width:100%;border-collapse:collapse;margin:1em 0;font-family:system-ui,sans-serif;font-size:.95rem}
+th,td{border:1px solid var(--bord);padding:8px 10px;text-align:left}
+th{background:var(--carte);color:var(--or)}
+.encadre{background:var(--carte);border-left:4px solid var(--or);padding:14px 18px;border-radius:6px;margin:1.4em 0}
+.plateformes .carte .corps{display:flex;flex-direction:column;gap:10px;height:100%}
+.plateformes .carte .btn{margin-top:auto;text-align:center}
+details{background:var(--carte);border:1px solid var(--bord);border-radius:8px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:bold}
+footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-ui,sans-serif;text-align:center;padding:24px 16px}
+@media (max-width:600px){body{font-size:16px}header.bandeau{min-height:min(70vh,560px)}th,td{padding:6px}}
+.fil{font:14px system-ui,sans-serif;color:var(--doux);margin:14px 0 0}.fil a{text-decoration:none}
+header.bandeau.court{min-height:min(42vh,420px)}
+header.bandeau.court::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,11,20,.97) 15%,rgba(14,11,20,.55) 60%,rgba(14,11,20,.15))}header.bandeau.court .titre{z-index:1}
+@media (max-width:900px){header.bandeau.court{display:block;min-height:0}header.bandeau.court img{position:static;display:block;height:auto;aspect-ratio:16/9;opacity:.9}header.bandeau.court::after{display:none}header.bandeau.court .titre{padding:18px 16px 28px}}
+.mes td,.mes th{text-align:center}.mes .oui{background:#1f3a2a;font-weight:bold}.mes .non{color:var(--doux)}.defile{overflow-x:auto}
+.plis td.g{background:rgba(216,178,74,.18);outline:1px solid rgba(216,178,74,.55);outline-offset:-1px}.plis td,.plis th{padding-left:.4em!important;padding-right:.4em!important}.at{color:#e6c264}.rg{color:#ff8f8f}.nr{color:#dfe3ee}</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Une donne de jeu de tarot commentée, pli par pli", "description": "Apprendre le jeu de tarot avec un exemple complet à 4 joueurs : la main, l'enchère, l'écart, les 18 plis expliqués et le calcul des points.", "url": "https://tarot-gothique-2026.fr/exemple-donne-jeu-de-tarot-commentee.html", "inLanguage": "fr-FR", "datePublished": "2026-12-11", "author": {"@type": "Person", "name": "Cyril Darbost"}, "image": "https://tarot-gothique-2026.fr/images/jeu-de-tarot-en-ligne-garde-sans.webp"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Jeu de tarot", "item": "https://tarot-gothique-2026.fr/"}, {"@type": "ListItem", "position": 2, "name": "Exemple de donne", "item": "https://tarot-gothique-2026.fr/exemple-donne-jeu-de-tarot-commentee.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment se déroule une donne de tarot ?", "acceptedAnswer": {"@type": "Answer", "text": "Le donneur distribue les cartes et constitue le chien, chacun parle une fois, le preneur ramasse le chien et écarte six cartes à 4 joueurs, puis on joue tous les plis et on compte les points."}}, {"@type": "Question", "name": "Qui joue la première carte au tarot ?", "acceptedAnswer": {"@type": "Answer", "text": "Le joueur placé à droite du donneur. Ensuite, c'est toujours le gagnant du pli qui entame le suivant."}}, {"@type": "Question", "name": "Doit-on monter à l'atout sur son partenaire ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. L'obligation de monter vaut même quand un membre de votre camp est déjà maître du pli. Dans notre exemple, c'est ce qui force une défenseuse à jouer le 21."}}, {"@type": "Question", "name": "Combien de points le preneur doit-il faire ?", "acceptedAnswer": {"@type": "Answer", "text": "56 points sans Bout, 51 avec un Bout, 41 avec deux Bouts et 36 avec les trois. Ce sont les Bouts présents dans ses plis à la fin qui comptent."}}]}]}
+</script>
+</head>
+<body>
+<header class="bandeau court" style="min-height:0;display:block">
+<div class="titre">
+<p class="fil"><a href="./">Jeu de tarot</a> › Guides</p>
+<h1 class="ex-h1" data-niv="1">Une donne de jeu de tarot commentée, pli par pli</h1>
+<p class="chapo">Suivez une partie complète à 4 joueurs, de la main de départ au compte des points. Vous êtes le preneur, et vous allez gagner votre Garde de 10,5 points.</p>
+</div>
+</header>
+
+<nav class="menu" aria-label="Guides">
+<ul>
+<li><a href="./">Accueil</a></li>
+<li><a href="jeu-de-tarot-bouts.html">Les Bouts</a></li><li><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></li><li><a href="jeu-de-tarot-contrats.html">Les contrats</a></li><li><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></li><li><a href="jeu-de-tarot-multijoueur.html">Le jeu de tarot multijoueur</a></li><li><a href="jeu-de-tarot-a-5.html">Le tarot à 5</a></li><li><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></li><li><a href="jeu-de-tarot-en-ligne.html">Le jeu de tarot en ligne</a></li><li><a href="jeu-de-tarot-francais.html">Le tarot français, gratuit</a></li>
+<li><a href="calculateur-points-jeu-de-tarot.html">Calculateur de points</a></li>
+<li><a href="./#telecharger">Télécharger</a></li>
+</ul>
+</nav>
+
+<main>
+<section id="main">
+<h2 class="ex-h2" data-niv="2">Votre main au jeu de tarot : faut-il prendre ?</h2>
+<p>Nora a distribué. Léa et Paul passent. C'est à vous, avec ces 18 cartes :</p>
+<ul><li><strong>Atouts :</strong> <b class="at">20</b>, <b class="at">15</b>, <b class="at">12</b>, <b class="at">10</b>, <b class="at">9</b>, <b class="at">7</b>, <b class="at">1</b></li><li><strong>Excuse :</strong> <b class="at">Excuse</b></li><li><strong>Pique :</strong> <span class="nr">Roi&nbsp;♠</span>, <span class="nr">Valet&nbsp;♠</span>, <span class="nr">10&nbsp;♠</span>, <span class="nr">8&nbsp;♠</span>, <span class="nr">5&nbsp;♠</span>, <span class="nr">3&nbsp;♠</span></li><li><strong>Cœur :</strong> <span class="rg">Cav.&nbsp;♥</span>, <span class="rg">Valet&nbsp;♥</span>, <span class="rg">7&nbsp;♥</span>, <span class="rg">5&nbsp;♥</span></li></ul>
+<p>Vous avez <strong>sept atouts et deux Bouts</strong> : le Petit (l'atout 1) et l'Excuse. Vous annoncez une <strong>Garde</strong>, et Nora passe. Avec deux Bouts dans vos plis à la fin, il vous faudra <strong>41 points</strong>. Pour estimer une main, voyez <a href="combien-atouts-prendre-jeu-de-tarot.html">combien d'atouts il faut pour prendre</a>.</p>
+</section>
+
+<section id="ecart">
+<h3 class="ex-h2" data-niv="2">Le chien et l'écart, sur un exemple de jeu de tarot</h3>
+<p>Vous retournez le chien : <span class="rg">Roi&nbsp;♥</span>, <span class="rg">Cav.&nbsp;♦</span>, <span class="nr">9&nbsp;♠</span>, <span class="nr">7&nbsp;♣</span>, <span class="nr">2&nbsp;♣</span>, <span class="rg">5&nbsp;♦</span>. Vous prenez ces six cartes, puis vous en écartez six : <span class="rg">Cav.&nbsp;♦</span>, <span class="rg">5&nbsp;♦</span>, <span class="nr">7&nbsp;♣</span>, <span class="nr">2&nbsp;♣</span>, <span class="rg">Valet&nbsp;♥</span>, <span class="rg">Cav.&nbsp;♥</span>.</p>
+<p><strong>Pourquoi celles-là ?</strong> Vous n'avez plus ni Carreau ni Trèfle : vous pourrez couper ces deux couleurs. Et vous mettez à l'abri un Valet et deux Cavaliers, soit déjà <strong>8 points</strong>. Le Roi de Cœur, lui, est interdit à l'écart. <a href="ecart-jeu-de-tarot-coupe.html">Deux coupes valent mieux qu'une</a>, nous l'avons mesuré.</p>
+</section>
+
+<section id="plis">
+<h4 class="ex-h2" data-niv="2">Les 18 plis de cette donne de jeu de tarot</h4>
+<p>Le signe ▸ indique qui entame, la case dorée qui gagne le pli. Les nombres dorés sont des atouts. La dernière colonne additionne vos points, écart compris.</p>
+<p class="ex-h3" data-niv="3">Plis 1 à 4 : encaisser ses Rois</p>
+<div class="defile"><table class="mes plis"><thead><tr><th>Pli</th><th>Léa</th><th>Paul</th><th>Vous</th><th>Nora</th><th>Vos points</th></tr></thead><tbody><tr><th>1</th><td>▸ <span class="rg">Roi&nbsp;♦</span></td><td><span class="rg">3&nbsp;♦</span></td><td class=g><b class="at">15</b></td><td><span class="rg">1&nbsp;♦</span></td><td>14</td></tr><tr><th>2</th><td><span class="nr">2&nbsp;♠</span></td><td><span class="nr">7&nbsp;♠</span></td><td class=g>▸ <span class="nr">Roi&nbsp;♠</span></td><td><span class="nr">1&nbsp;♠</span></td><td>20</td></tr><tr><th>3</th><td><span class="rg">1&nbsp;♥</span></td><td><span class="rg">4&nbsp;♥</span></td><td class=g>▸ <span class="rg">Roi&nbsp;♥</span></td><td><span class="rg">3&nbsp;♥</span></td><td>26</td></tr><tr><th>4</th><td><span class="rg">2&nbsp;♥</span></td><td class=g><span class="rg">Dame&nbsp;♥</span></td><td>▸ <span class="rg">5&nbsp;♥</span></td><td><span class="rg">8&nbsp;♥</span></td><td>26</td></tr></tbody></table></div>
+<p>Léa, à droite de Nora, entame son Roi de Carreau. Vous n'avez plus de Carreau : vous coupez et prenez le Roi. Vous jouez le 15 et non le Petit, car Nora joue après vous et pourrait couper plus haut. Vous encaissez ensuite vos deux Rois, puis vous rendez la main avec un petit Cœur.</p>
+<p class="ex-h3" data-niv="3">Plis 5 à 9 : le 21 tombe, le Petit est sauvé</p>
+<div class="defile"><table class="mes plis"><thead><tr><th>Pli</th><th>Léa</th><th>Paul</th><th>Vous</th><th>Nora</th><th>Vos points</th></tr></thead><tbody><tr><th>5</th><td class=g><b class="at">6</b></td><td>▸ <span class="rg">6&nbsp;♥</span></td><td><span class="rg">7&nbsp;♥</span></td><td><b class="at">3</b></td><td>26</td></tr><tr><th>6</th><td>▸ <span class="nr">Dame&nbsp;♠</span></td><td class=g><b class="at">11</b></td><td><span class="nr">3&nbsp;♠</span></td><td><span class="nr">Cav.&nbsp;♠</span></td><td>26</td></tr><tr><th>7</th><td><b class="at">2</b></td><td>▸ <span class="rg">9&nbsp;♥</span></td><td><b class="at">7</b></td><td class=g><b class="at">21</b></td><td>26</td></tr><tr><th>8</th><td><span class="nr">3&nbsp;♣</span></td><td><span class="nr">Dame&nbsp;♣</span></td><td class=g><b class="at">1</b></td><td>▸ <span class="nr">Roi&nbsp;♣</span></td><td>39</td></tr><tr><th>9</th><td><b class="at">8</b></td><td><b class="at">13</b></td><td class=g>▸ <b class="at">20</b></td><td><b class="at">4</b></td><td>41</td></tr></tbody></table></div>
+<p><strong>Pli 7, le coup à retenir.</strong> Vous coupez du 7. Nora n'a plus de Cœur non plus, et ses seuls atouts sont le 4, le 5 et le 21. Elle doit jouer un atout plus fort que le vôtre : elle n'a pas le choix, le 21 part sur ce petit pli. Votre 20 devient l'atout le plus fort.</p>
+<p><strong>Pli 8, le Petit.</strong> Nora joue le Roi de Trèfle, Paul donne sa Dame. Vous jouez en dernier : plus personne ne peut vous couper. C'est le moment idéal pour couper avec le Petit. Ce pli rapporte 13 points.</p>
+<p>Au pli 9, votre 20 prend un atout à chaque défenseur. Vous avez 41 points : le contrat est déjà atteint, à condition de ne pas perdre l'Excuse.</p>
+<p class="ex-h3" data-niv="3">Plis 10 à 18 : finir sans perdre l'Excuse</p>
+<div class="defile"><table class="mes plis"><thead><tr><th>Pli</th><th>Léa</th><th>Paul</th><th>Vous</th><th>Nora</th><th>Vos points</th></tr></thead><tbody><tr><th>10</th><td><b class="at">14</b></td><td class=g><b class="at">17</b></td><td>▸ <span class="nr">5&nbsp;♠</span></td><td><span class="nr">6&nbsp;♠</span></td><td>41</td></tr><tr><th>11</th><td class=g><b class="at">16</b></td><td>▸ <span class="rg">10&nbsp;♥</span></td><td><b class="at">9</b></td><td><b class="at">5</b></td><td>41</td></tr><tr><th>12</th><td>▸ <span class="nr">6&nbsp;♣</span></td><td><span class="nr">8&nbsp;♣</span></td><td class=g><b class="at">10</b></td><td><span class="nr">1&nbsp;♣</span></td><td>43</td></tr><tr><th>13</th><td class=g><b class="at">18</b></td><td><span class="nr">Valet&nbsp;♣</span></td><td>▸ <span class="nr">8&nbsp;♠</span></td><td><span class="nr">4&nbsp;♠</span></td><td>43</td></tr><tr><th>14</th><td>▸ <span class="nr">9&nbsp;♣</span></td><td><span class="nr">10&nbsp;♣</span></td><td class=g><b class="at">12</b></td><td><span class="nr">Cav.&nbsp;♣</span></td><td>47</td></tr><tr><th>15</th><td class=g><b class="at">19</b></td><td><span class="nr">4&nbsp;♣</span></td><td>▸ <span class="nr">9&nbsp;♠</span></td><td><span class="rg">2&nbsp;♦</span></td><td>47</td></tr><tr><th>16</th><td>▸ <span class="rg">4&nbsp;♦</span></td><td><span class="rg">6&nbsp;♦</span></td><td><b class="at">Excuse</b></td><td class=g><span class="rg">Dame&nbsp;♦</span></td><td>51,5</td></tr><tr><th>17</th><td><span class="rg">7&nbsp;♦</span></td><td class=g><span class="rg">10&nbsp;♦</span></td><td><span class="nr">10&nbsp;♠</span></td><td>▸ <span class="rg">9&nbsp;♦</span></td><td>51,5</td></tr><tr><th>18</th><td><span class="rg">8&nbsp;♦</span></td><td class=g>▸ <span class="nr">5&nbsp;♣</span></td><td><span class="nr">Valet&nbsp;♠</span></td><td><span class="rg">Valet&nbsp;♦</span></td><td>51,5</td></tr></tbody></table></div>
+<p>Au pli 13, Paul n'a plus ni Pique ni atout. Il peut jouer ce qu'il veut, et donne un Valet à Léa, qui gagne le pli pour la défense. Au pli 16, vous n'avez plus d'atout : vous posez l'<strong>Excuse</strong>. Vous perdez le pli, mais elle vous revient avec ses 4,5 points. Il ne fallait pas la garder : au dernier pli, <a href="jeu-de-tarot-excuse.html">l'Excuse change de camp</a>.</p>
+</section>
+
+<section id="points">
+<h5 class="ex-h2" data-niv="2">Compter les points de cet exemple de jeu de tarot</h5>
+<ol><li><strong>Vos points :</strong> 51,5, écart compris. La défense a le reste, 39,5, car une donne vaut toujours 91.</li><li><strong>Votre objectif :</strong> deux Bouts dans vos plis, donc 41.</li><li><strong>L'écart de points :</strong> 51,5 − 41 = 10,5.</li><li><strong>La valeur de la donne :</strong> (25 + 10,5) × 2 pour une Garde = 71.</li></ol>
+<p>Chaque défenseur perd 71 points et vous en gagnez trois fois plus, soit <strong>213</strong>. Refaites le calcul dans le <a href="calculateur-points-jeu-de-tarot.html">calculateur de points</a>.</p>
+<div class="encadre"><p><strong>Règle maison.</strong> Dans beaucoup de clubs, vous donneriez une petite carte au gagnant du pli en échange de l'Excuse, et vous auriez 51 points. Tarot Gothique ne pratique pas cet échange.</p></div>
+</section>
+
+<section id="lecons">
+<div class="ex-h2" data-niv="2">Les quatre leçons de cette donne</div>
+<ul><li>Un bon écart prépare des coupes, il ne sert pas seulement à cacher des points.</li><li>Tout le monde doit monter à l'atout, même sur son propre camp.</li><li>Le Petit se sauve en coupant quand on joue en dernier.</li><li>L'Excuse se joue avant le dernier pli.</li></ul>
+<p>Cette donne a été tirée au hasard et jouée par l'IA de Tarot Gothique 2026 ; les prénoms sont inventés. Pour vous exercer avec des conseils à chaque carte, l'<a href="https://tarot-gothique-2026.com/ecole-du-tarot.html">École du tarot</a> est gratuite (connexion Internet nécessaire).</p>
+</section>
+
+<section id="faq">
+<h6 class="ex-h2" data-niv="2">Débuter au jeu de tarot : vos questions</h6>
+<details><summary>Comment se déroule une donne de tarot ?</summary><p>Le donneur distribue les cartes et constitue le chien, chacun parle une fois, le preneur ramasse le chien et écarte six cartes à 4 joueurs, puis on joue tous les plis et on compte les points.</p></details><details><summary>Qui joue la première carte au tarot ?</summary><p>Le joueur placé à droite du donneur. Ensuite, c'est toujours le gagnant du pli qui entame le suivant.</p></details><details><summary>Doit-on monter à l'atout sur son partenaire ?</summary><p>Oui. L'obligation de monter vaut même quand un membre de votre camp est déjà maître du pli. Dans notre exemple, c'est ce qui force une défenseuse à jouer le 21.</p></details><details><summary>Combien de points le preneur doit-il faire ?</summary><p>56 points sans Bout, 51 avec un Bout, 41 avec deux Bouts et 36 avec les trois. Ce sont les Bouts présents dans ses plis à la fin qui comptent.</p></details>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Tarot Gothique (Cyril Darbost) · <a href="./">Jeu de tarot</a> · <a href="https://tarot-gothique-2026.com/">Site officiel Tarot Gothique 2026</a> · <a href="https://tarot-gothique-2026.com/privacy.html">Confidentialité</a> · <a href="https://discord.gg/PAgE8Y3MSN">Discord</a></p>
+</footer>
+</body>
+</html>

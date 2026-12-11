@@ -33,6 +33,7 @@
 
 ## Pages utiles de ce site
 
+- [Exemple de donne de tarot commentée pour débutants : main, Garde, écart, 18 plis et calcul des points](https://tarot-gothique-2026.fr/exemple-donne-jeu-de-tarot-commentee.html)
 - [Faut-il faire une coupe à l'écart au tarot ? Test sur 382 579 donnes : deux coupes valent mieux qu'une, une vaut mieux qu'aucune](https://tarot-gothique-2026.fr/ecart-jeu-de-tarot-coupe.html)
 - [Quel Roi appeler au tarot à 5 ? Test sur 135 426 donnes : le Roi de la couleur la plus longue, jamais dans sa coupe](https://tarot-gothique-2026.fr/quel-roi-appeler-jeu-de-tarot-a-5.html)
 - [Combien d'atouts pour prendre au tarot ? Mesure originale sur 552 310 donnes : à 4 joueurs, 8 atouts avec un Bout, 4 avec deux Bouts](https://tarot-gothique-2026.fr/combien-atouts-prendre-jeu-de-tarot.html)
