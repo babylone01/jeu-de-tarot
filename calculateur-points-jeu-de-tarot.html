@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur de points au jeu de tarot, à 3, 4 ou 5 joueurs</title>
+<meta name="description" content="Calculateur de points gratuit pour jeu de tarot à 3, 4 ou 5 joueurs : feuille de marque, détail de chaque donne, récapitulatif à partager et antisèche à imprimer.">
+<link rel="canonical" href="https://tarot-gothique-2026.fr/calculateur-points-jeu-de-tarot.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Calculateur de points au jeu de tarot, à 3, 4 ou 5 joueurs">
+<meta property="og:description" content="Calculateur de points gratuit pour jeu de tarot à 3, 4 ou 5 joueurs : feuille de marque, détail de chaque donne, récapitulatif à partager et antisèche à imprimer.">
+<meta property="og:url" content="https://tarot-gothique-2026.fr/calculateur-points-jeu-de-tarot.html">
+<meta property="og:image" content="https://tarot-gothique-2026.fr/images/jeu-de-tarot-en-ligne-garde-sans.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+/* TITRES-UNIQUES */
+.ex-h1 { display: block; font-weight: bold; font-size: 2em;margin-block:0.67em; }
+.ex-h2 { display: block; font-weight: bold; font-size: 1.5em;margin-block:0.83em; }
+.ex-h3 { display: block; font-weight: bold; font-size: 1.17em;margin-block:1em; }
+.ex-h4 { display: block; font-weight: bold; font-size: 1em;margin-block:1.33em; }
+.ex-h5 { display: block; font-weight: bold; font-size: 0.83em;margin-block:1.67em; }
+.ex-h6 { display: block; font-weight: bold; font-size: 0.67em;margin-block:2.33em; }
+
+:root{--fond:#0e0b14;--carte:#1a1522;--bord:#3a2d46;--or:#d9b45a;--texte:#ece6f2;--doux:#b3a8bf;--lien:#f0cf7a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.65 Georgia,"Times New Roman",serif}
+a{color:var(--lien)}
+header.bandeau{position:relative;min-height:min(62vh,620px);display:flex;align-items:flex-end;background:#000}
+header.bandeau img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+header.bandeau .titre{position:relative;max-width:1000px;margin:0 auto;padding:32px 16px 40px;width:100%}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.ex-h1 {font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 .4em;color:var(--or)}
+.chapo{font-size:1.15rem;max-width:720px;margin:0 0 1.2em}
+.boutons{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 18px;border-radius:6px;background:var(--or);color:#1a1208;text-decoration:none;font-weight:bold;font-family:system-ui,sans-serif}
+.btn.sec{background:transparent;color:var(--or);border:1px solid var(--or)}
+nav.menu{background:#130f1a;border-bottom:1px solid var(--bord);font-family:system-ui,sans-serif;font-size:.95rem}
+nav.menu ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0 auto;padding:10px 16px;max-width:1000px}
+nav.menu a{text-decoration:none}
+main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}
+h2{color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+.ex-h2 {color:var(--or);font-size:1.6rem;margin:2em 0 .5em;line-height:1.25}
+h3{font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+.ex-h3 {font-size:1.15rem;margin:0 0 .4em;color:var(--texte)}
+p,li{color:var(--texte)}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:1em 0}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.carte img{width:100%;height:auto;aspect-ratio:1024/460;object-fit:cover;display:block}
+.carte .corps{padding:14px 16px 16px}
+.carte p{margin:0;color:var(--doux);font-size:.97rem}
+figure{margin:1.4em 0}
+figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--bord)}
+figcaption{color:var(--doux);font-size:.9rem;margin-top:6px}
+table{width:100%;border-collapse:collapse;margin:1em 0;font-family:system-ui,sans-serif;font-size:.95rem}
+th,td{border:1px solid var(--bord);padding:8px 10px;text-align:left}
+th{background:var(--carte);color:var(--or)}
+.encadre{background:var(--carte);border-left:4px solid var(--or);padding:14px 18px;border-radius:6px;margin:1.4em 0}
+.plateformes .carte .corps{display:flex;flex-direction:column;gap:10px;height:100%}
+.plateformes .carte .btn{margin-top:auto;text-align:center}
+details{background:var(--carte);border:1px solid var(--bord);border-radius:8px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:bold}
+footer{border-top:1px solid var(--bord);color:var(--doux);font:14px/1.6 system-ui,sans-serif;text-align:center;padding:24px 16px}
+@media (max-width:600px){body{font-size:16px}header.bandeau{min-height:min(70vh,560px)}th,td{padding:6px}}
+.fil{font:14px system-ui,sans-serif;color:var(--doux);margin:14px 0 0}.fil a{text-decoration:none}
+header.bandeau.court{min-height:min(42vh,420px)}
+header.bandeau.court::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,11,20,.97) 15%,rgba(14,11,20,.55) 60%,rgba(14,11,20,.15))}header.bandeau.court .titre{z-index:1}
+@media (max-width:900px){header.bandeau.court{display:block;min-height:0}header.bandeau.court img{position:static;display:block;height:auto;aspect-ratio:16/9;opacity:.9}header.bandeau.court::after{display:none}header.bandeau.court .titre{padding:18px 16px 28px}}
+
+.outil{background:var(--carte);border:1px solid var(--bord);border-radius:10px;padding:16px;margin:1em 0;font-family:system-ui,sans-serif}
+.outil fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}.outil legend,.outil label.l{display:block;font-weight:bold;color:var(--or);margin-bottom:6px;padding:0}
+.choix{display:flex;flex-wrap:wrap;gap:8px}.choix label{position:relative}.choix input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.choix span{display:block;padding:11px 14px;border:1px solid var(--bord);border-radius:8px;background:#0e0b14;min-width:44px;text-align:center}
+.choix input:checked+span{background:var(--or);color:#1a1208;font-weight:bold}.choix input:focus-visible+span{outline:3px solid #fff}
+.champs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.outil input[type=text],.outil input[type=number],.outil select{width:100%;padding:11px;border-radius:8px;border:1px solid var(--bord);background:#0e0b14;color:var(--texte);font:16px system-ui,sans-serif}
+.outil button{padding:12px 16px;border-radius:8px;border:1px solid var(--or);background:transparent;color:var(--or);font:bold 16px system-ui,sans-serif;cursor:pointer}
+.outil button.p{background:var(--or);color:#1a1208}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#detail{border-left:4px solid var(--or);padding:10px 14px;background:#0e0b14;border-radius:6px;margin-top:14px}#detail p{margin:.2em 0}
+.defile{overflow-x:auto}#feuille td,#feuille th{text-align:right;white-space:nowrap}#feuille td:first-child,#feuille th:first-child{text-align:left}
+#feuille tfoot td{font-weight:bold;color:var(--or);font-size:1.1em}#feuille button{padding:6px 11px;font-size:16px}
+@media(max-width:600px){#bloc-feuille{padding:10px 6px}#feuille{font-size:.82rem}#feuille td,#feuille th{padding:6px 4px;white-space:normal;overflow-wrap:anywhere}#feuille td:first-child,#feuille th:first-child{min-width:64px;overflow-wrap:normal}#feuille td:nth-child(n+2){white-space:nowrap;overflow-wrap:normal}#feuille button{padding:6px 8px}}
+.erreur{color:#ff9d8a;font-weight:bold}[hidden]{display:none!important}.papier{display:none}
+@media print{body{background:#fff;color:#000;font-size:12px}header.bandeau,nav.menu,footer,main>section:not(#antiseche),.pas-papier{display:none!important}#antiseche *{color:#000!important;background:#fff!important}table{margin:.5em 0}th,td{padding:4px 6px;border-color:#555}.papier{display:block}.papier td{height:22px}.aide{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;align-items:start}#antiseche h4{margin:0 0 6px}@page{size:A4;margin:12mm}main{padding:0 2px!important}#antiseche table{line-height:1.25;font-size:12px}#antiseche{margin:0}}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculateur de points au jeu de tarot", "url": "https://tarot-gothique-2026.fr/calculateur-points-jeu-de-tarot.html", "description": "Calculateur de points gratuit pour jeu de tarot à 3, 4 ou 5 joueurs : feuille de marque, détail de chaque donne, récapitulatif à partager et antisèche à imprimer.", "applicationCategory": "GameApplication", "operatingSystem": "Tout navigateur récent", "browserRequirements": "JavaScript", "inLanguage": "fr-FR", "isAccessibleForFree": true, "datePublished": "2026-12-11", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "featureList": ["Calcul des points à 3, 4 ou 5 joueurs", "Feuille de marque sur plusieurs donnes", "Détail du calcul de chaque donne", "Récapitulatif à partager", "Antisèche et feuille de score à imprimer"], "author": {"@type": "Person", "name": "Cyril Darbost"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Jeu de tarot", "item": "https://tarot-gothique-2026.fr/"}, {"@type": "ListItem", "position": 2, "name": "Calculateur de points", "item": "https://tarot-gothique-2026.fr/calculateur-points-jeu-de-tarot.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Comment compter les points à la fin d'une donne ?", "acceptedAnswer": {"@type": "Answer", "text": "Comptez les points des plis du preneur : 4,5 par Roi ou Bout, 3,5 par Dame, 2,5 par Cavalier, 1,5 par Valet et 0,5 pour toute autre carte. Le total des 78 cartes fait 91 points. Comparez ensuite au seuil : 36 points avec trois Bouts, 41 avec deux, 51 avec un, 56 sans Bout."}}, {"@type": "Question", "name": "Quelle est la formule de calcul ?", "acceptedAnswer": {"@type": "Answer", "text": "(25 + écart au seuil) × contrat. Le Petit au bout ajoute ou retire 10 points avant la multiplication. La poignée et le chelem s'ajoutent après, sans être multipliés."}}, {"@type": "Question", "name": "Qui touche la prime de poignée ?", "acceptedAnswer": {"@type": "Answer", "text": "Le camp qui gagne la donne, même si c'est l'autre camp qui a montré la poignée."}}, {"@type": "Question", "name": "Comment répartir les points à 5 joueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Le preneur compte double et son partenaire compte simple. Chacun des trois défenseurs paie ou reçoit une part. Si le preneur joue seul, il compte quatre parts."}}, {"@type": "Question", "name": "La feuille de marque est-elle enregistrée ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, sur votre appareil seulement, dans ce navigateur. Aucun compte n'est demandé et rien n'est envoyé."}}, {"@type": "Question", "name": "Les points sont-ils arrondis ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Le calculateur garde les demi-points, comme Tarot Gothique 2026. Si votre table arrondit, saisissez le total déjà arrondi."}}]}]}
+</script>
+</head>
+<body>
+<header class="bandeau court" style="min-height:0;display:block">
+<div class="titre">
+<p class="fil"><a href="./">Jeu de tarot</a> › Outils</p>
+<h1 class="ex-h1" data-niv="1">Calculateur de points au jeu de tarot</h1>
+<p class="chapo">Ce calculateur gratuit compte les points d'une partie de tarot à 3, 4 ou 5 joueurs, jouée avec de vraies cartes. Il tient la feuille de marque, explique chaque score et s'utilise sans inscription.</p>
+</div>
+</header>
+
+<nav class="menu" aria-label="Guides">
+<ul>
+<li><a href="./">Accueil</a></li>
+<li><a href="jeu-de-tarot-bouts.html">Les Bouts</a></li><li><a href="jeu-de-tarot-excuse.html">L&#x27;Excuse</a></li><li><a href="jeu-de-tarot-contrats.html">Les contrats</a></li><li><a href="jeu-de-tarot-3-4-5-joueurs.html">À 3, 4 ou 5 joueurs</a></li><li><a href="jeu-de-tarot-multijoueur.html">Le jeu de tarot multijoueur</a></li><li><a href="jeu-de-tarot-a-5.html">Le tarot à 5</a></li><li><a href="jeu-de-tarot-gratuit.html">Jouer au tarot gratuitement</a></li><li><a href="jeu-de-tarot-en-ligne.html">Le jeu de tarot en ligne</a></li><li><a href="jeu-de-tarot-francais.html">Le tarot français, gratuit</a></li>
+<li><a href="calculateur-points-jeu-de-tarot.html">Calculateur de points</a></li>
+<li><a href="./#telecharger">Télécharger</a></li>
+</ul>
+</nav>
+
+<main>
+<section id="outil">
+<h2 class="ex-h2" data-niv="2">Compter une donne de jeu de tarot</h2>
+<noscript><p>Ce calculateur a besoin de JavaScript. Le tableau de l'antisèche, plus bas, permet de compter à la main.</p></noscript>
+<form id="calc" class="outil" autocomplete="off" novalidate>
+<fieldset><legend>Nombre de joueurs</legend><div class="choix"><label><input type="radio" name="n" value="3"><span>3</span></label><label><input type="radio" name="n" value="4" checked><span>4</span></label><label><input type="radio" name="n" value="5"><span>5</span></label></div><p id="fige" hidden>Le nombre de joueurs ne change plus en cours de partie. Touchez « Nouvelle partie » pour repartir.</p></fieldset>
+<details><summary>Écrire les prénoms</summary><div class="champs" style="margin-top:12px"><div id="nom-bloc-0"><label class="l" for="nom-0">Joueur 1</label><input type="text" id="nom-0" maxlength="16" autocomplete="off"></div><div id="nom-bloc-1"><label class="l" for="nom-1">Joueur 2</label><input type="text" id="nom-1" maxlength="16" autocomplete="off"></div><div id="nom-bloc-2"><label class="l" for="nom-2">Joueur 3</label><input type="text" id="nom-2" maxlength="16" autocomplete="off"></div><div id="nom-bloc-3"><label class="l" for="nom-3">Joueur 4</label><input type="text" id="nom-3" maxlength="16" autocomplete="off"></div><div id="nom-bloc-4"><label class="l" for="nom-4">Joueur 5</label><input type="text" id="nom-4" maxlength="16" autocomplete="off"></div></div></details>
+<div class="champs" style="margin:14px 0"><div><label class="l" for="preneur">Preneur</label><select id="preneur"></select></div>
+<div id="bloc-partenaire"><label class="l" for="partenaire">Partenaire (Roi appelé)</label><select id="partenaire"></select></div></div>
+<fieldset><legend>Contrat</legend><div class="choix"><label><input type="radio" name="contrat" value="petite"><span>Petite</span></label><label><input type="radio" name="contrat" value="garde" checked><span>Garde</span></label><label><input type="radio" name="contrat" value="sans"><span>Garde sans</span></label><label><input type="radio" name="contrat" value="contre"><span>Garde contre</span></label></div></fieldset>
+<fieldset><legend>Bouts dans les plis de l'attaque</legend><div class="choix"><label><input type="radio" name="bouts" value="0"><span>0</span></label><label><input type="radio" name="bouts" value="1" checked><span>1</span></label><label><input type="radio" name="bouts" value="2"><span>2</span></label><label><input type="radio" name="bouts" value="3"><span>3</span></label></div></fieldset>
+<fieldset><legend>Points comptés</legend><div class="choix"><label><input type="radio" name="camp" value="attaque" checked><span>Par l'attaque</span></label><label><input type="radio" name="camp" value="defense"><span>Par la défense</span></label></div>
+<label class="l" for="points" style="margin-top:10px">Total de ces points, de 0 à 91</label><input type="text" inputmode="decimal" id="points" placeholder="Exemple : 47,5"></fieldset>
+<details><summary>Petit au bout, poignée, chelem</summary><div class="champs" style="margin-top:12px">
+<div><label class="l" for="petit">Petit au bout</label><select id="petit"><option value="non">Non</option><option value="attaque">Gagné par l'attaque</option><option value="defense">Gagné par la défense</option></select></div>
+<div><label class="l" for="poignee">Poignée montrée</label><select id="poignee"><option value="aucune">Aucune</option><option value="simple">Simple (20)</option><option value="double">Double (30)</option><option value="triple">Triple (40)</option></select></div>
+<div><label class="l" for="chelem">Chelem</label><select id="chelem"><option value="aucun">Aucun</option><option value="annonce">Annoncé et réussi (+400)</option><option value="surprise">Réussi sans annonce (+200)</option><option value="rate">Annoncé et manqué (−200)</option><option value="defense">Réussi par la défense (−200)</option></select></div>
+</div><p id="aide-poignee"></p></details>
+<div id="detail" aria-live="polite">Indiquez les points : le calcul détaillé s'affiche ici.</div>
+<div class="actions"><button class="p" id="ajouter" type="submit">Ajouter à la feuille de marque</button><button type="button" id="suppr" hidden>Supprimer cette donne</button></div>
+<p id="msg" role="status"></p>
+</form>
+</section>
+
+<section id="marque">
+<h3 class="ex-h2" data-niv="2">La feuille de marque de votre jeu de tarot</h3>
+<p id="vide">Les donnes ajoutées s'inscrivent ici, avec le total de chaque joueur. La feuille reste enregistrée sur votre appareil si vous fermez la page.</p>
+<div id="bloc-feuille" class="outil" hidden><div class="defile"><table id="feuille"><thead></thead><tbody></tbody><tfoot></tfoot></table></div>
+<div class="actions"><button type="button" class="p" id="copier">Partager le récapitulatif</button><button type="button" id="neuve">Nouvelle partie</button></div><p id="copie" role="status" style="white-space:pre-line"></p></div>
+</section>
+
+<section id="antiseche">
+<h4 class="ex-h2" data-niv="2">Antisèche du jeu de tarot à imprimer</h4>
+<p class="pas-papier">Une page pour la table : les seuils, les contrats, les primes et une feuille de score vierge.</p>
+<div class="aide"><table><thead><tr><th>Bouts de l'attaque</th><th>Points à faire</th></tr></thead><tbody><tr><td>3 Bouts</td><td>36</td></tr><tr><td>2 Bouts</td><td>41</td></tr><tr><td>1 Bout</td><td>51</td></tr><tr><td>Aucun Bout</td><td>56</td></tr></tbody></table>
+<table><thead><tr><th>Carte</th><th>Valeur</th></tr></thead><tbody><tr><td>Roi ou Bout (Petit, 21, Excuse)</td><td>4,5</td></tr><tr><td>Dame</td><td>3,5</td></tr><tr><td>Cavalier</td><td>2,5</td></tr><tr><td>Valet</td><td>1,5</td></tr><tr><td>Autre carte</td><td>0,5</td></tr></tbody></table>
+<table><thead><tr><th>Contrat</th><th>Multiplicateur</th><th>Chien</th></tr></thead><tbody><tr><td>Petite</td><td>× 1</td><td>Pris par le preneur</td></tr><tr><td>Garde</td><td>× 2</td><td>Pris par le preneur</td></tr><tr><td>Garde sans</td><td>× 4</td><td>Caché, compté au preneur</td></tr><tr><td>Garde contre</td><td>× 6</td><td>Caché, compté à la défense</td></tr></tbody></table>
+<table><thead><tr><th>Poignée</th><th>Prime</th><th>À 3</th><th>À 4</th><th>À 5</th></tr></thead><tbody><tr><td>Simple</td><td>20</td><td>13 atouts</td><td>10</td><td>8</td></tr><tr><td>Double</td><td>30</td><td>15</td><td>13</td><td>10</td></tr><tr><td>Triple</td><td>40</td><td>18</td><td>15</td><td>13</td></tr></tbody></table></div>
+<p><strong>Calcul :</strong> (25 + écart au seuil, plus ou moins 10 pour le Petit au bout) × contrat, puis poignée et chelem sans multiplier.</p>
+<div class="papier"><table><thead><tr><th>Donne</th><th>Joueur</th><th>Joueur</th><th>Joueur</th><th>Joueur</th><th>Joueur</th></tr></thead><tbody><tr><td>1</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>5</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>7</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>8</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>9</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>10</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>11</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>12</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>13</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>14</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>15</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table><p>Feuille gratuite : tarot-gothique-2026.fr</p></div>
+<div class="outil pas-papier"><button type="button" class="p" id="imprimer">Imprimer l'antisèche et la feuille</button></div>
+</section>
+
+<section id="exemple">
+<h5 class="ex-h2" data-niv="2">Un exemple de calcul au jeu de tarot</h5>
+<p>À 4 joueurs, une Garde réussie avec 2 Bouts et 47 points : il en fallait 41, l'écart est de 6. Une part vaut (25 + 6) × 2 = 62. Chaque défenseur perd 62 points et le preneur en gagne 186. La somme des scores d'une donne est toujours nulle : c'est la vérification la plus rapide.</p>
+<p>Le calculateur suit les règles de <a href="https://tarot-gothique-2026.com/">Tarot Gothique 2026</a>. Si votre table a ses propres usages, par exemple pour le chelem, adaptez-les entre vous avant de commencer.</p>
+<div class="encadre"><p>Un débutant à table, ou un joueur qui manque ? L'<a href="https://tarot-gothique-2026.com/ecole-du-tarot.html">École du tarot</a> propose onze parties guidées gratuites, dans le navigateur ou sur Android. Une connexion Internet est nécessaire.</p></div>
+</section>
+
+<section id="faq">
+<h6 class="ex-h2" data-niv="2">Compter les points du jeu de tarot : vos questions</h6>
+<details><summary>Comment compter les points à la fin d&#x27;une donne ?</summary><p>Comptez les points des plis du preneur : 4,5 par Roi ou Bout, 3,5 par Dame, 2,5 par Cavalier, 1,5 par Valet et 0,5 pour toute autre carte. Le total des 78 cartes fait 91 points. Comparez ensuite au seuil : 36 points avec trois Bouts, 41 avec deux, 51 avec un, 56 sans Bout.</p></details><details><summary>Quelle est la formule de calcul ?</summary><p>(25 + écart au seuil) × contrat. Le Petit au bout ajoute ou retire 10 points avant la multiplication. La poignée et le chelem s&#x27;ajoutent après, sans être multipliés.</p></details><details><summary>Qui touche la prime de poignée ?</summary><p>Le camp qui gagne la donne, même si c&#x27;est l&#x27;autre camp qui a montré la poignée.</p></details><details><summary>Comment répartir les points à 5 joueurs ?</summary><p>Le preneur compte double et son partenaire compte simple. Chacun des trois défenseurs paie ou reçoit une part. Si le preneur joue seul, il compte quatre parts.</p></details><details><summary>La feuille de marque est-elle enregistrée ?</summary><p>Oui, sur votre appareil seulement, dans ce navigateur. Aucun compte n&#x27;est demandé et rien n&#x27;est envoyé.</p></details><details><summary>Les points sont-ils arrondis ?</summary><p>Non. Le calculateur garde les demi-points, comme Tarot Gothique 2026. Si votre table arrondit, saisissez le total déjà arrondi.</p></details>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Tarot Gothique (Cyril Darbost) · <a href="./">Jeu de tarot</a> · <a href="https://tarot-gothique-2026.com/">Site officiel Tarot Gothique 2026</a> · <a href="https://tarot-gothique-2026.com/privacy.html">Confidentialité</a> · <a href="https://discord.gg/PAgE8Y3MSN">Discord</a></p>
+</footer>
+<script>
+(function(){
+"use strict";
+var CLE="tg_calc_tarot_v1",$=function(i){return document.getElementById(i)};
+var MULT={petite:1,garde:2,sans:4,contre:6},NOM={petite:"Petite",garde:"Garde",sans:"Garde sans",contre:"Garde contre"};
+var SEUIL=[56,51,41,36],POI={aucune:0,simple:20,double:30,triple:40};
+var CHE={aucun:0,annonce:400,surprise:200,rate:-200,defense:-200};
+/* d : n, preneur, partenaire (index, ou -1 si seul), contrat, bouts, points (attaque), petit, poignee, chelem */
+function calcul(d){
+ var seuil=SEUIL[d.bouts],diff=d.points-seuil,ok=diff>=0,s=ok?1:-1,m=MULT[d.contrat];
+ var base=s*(25+Math.abs(diff))+(d.petit==="attaque"?10:d.petit==="defense"?-10:0);
+ var part=base*m+s*POI[d.poignee]+CHE[d.chelem],r=[],i;
+ var seul=d.n!==5||d.partenaire<0||d.partenaire===d.preneur;
+ for(i=0;i<d.n;i++)r.push(i===d.preneur?part*(seul?d.n-1:2):(!seul&&i===d.partenaire)?part:-part);
+ return{seuil:seuil,diff:diff,ok:ok,mult:m,part:part,scores:r};
+}
+window.tarotCalcul=calcul;
+function f(x){return(Math.round(x*100)/100).toString().replace(".",",").replace("-","−")}
+function sg(x){return(x>0?"+":"")+f(x)}
+var etat={n:4,noms:["Joueur 1","Joueur 2","Joueur 3","Joueur 4","Joueur 5"],donnes:[]},modif=-1;
+try{var v=JSON.parse(localStorage.getItem(CLE));if(v&&[3,4,5].indexOf(v.n)>=0&&Array.isArray(v.noms)&&v.noms.length===5&&Array.isArray(v.donnes))etat=v}catch(e){}
+function garde(){try{localStorage.setItem(CLE,JSON.stringify(etat))}catch(e){}}
+function val(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:""}
+function coche(n,v){var e=document.querySelector('input[name="'+n+'"][value="'+v+'"]');if(e)e.checked=true}
+function el(t,x){var e=document.createElement(t);if(x!==undefined)e.textContent=x;return e}
+function listes(){
+ var p=$("preneur"),q=$("partenaire"),a=p.value,b=q.value,i;
+ p.textContent="";q.textContent="";
+ var o=el("option","Personne (preneur seul)");o.value="-1";q.appendChild(o);
+ for(i=0;i<etat.n;i++){o=el("option",etat.noms[i]);o.value=i;p.appendChild(o);o=el("option",etat.noms[i]);o.value=i;q.appendChild(o)}
+ if(a!==""&&+a<etat.n)p.value=a;if(b!==""&&+b<etat.n)q.value=b;
+ $("bloc-partenaire").hidden=etat.n!==5;
+ for(i=0;i<5;i++)$("nom-bloc-"+i).hidden=i>=etat.n;
+ var s={3:[13,15,18],4:[10,13,15],5:[8,10,13]}[etat.n];
+ $("aide-poignee").textContent="À "+etat.n+" joueurs : simple à partir de "+s[0]+" atouts, double "+s[1]+", triple "+s[2]+".";
+}
+function lire(){
+ var t=$("points").value.replace(",","."),x=parseFloat(t);
+ if(t.trim()===""||isNaN(x)||x<0||x>91||Math.round(x*2)!==x*2)return{err:"Indiquez un total de points entre 0 et 91 (demi-points acceptés)."};
+ if(val("camp")==="defense")x=91-x;
+ var d={n:etat.n,preneur:+$("preneur").value,partenaire:etat.n===5?+$("partenaire").value:-1,contrat:val("contrat"),bouts:+val("bouts"),points:x,petit:$("petit").value,poignee:$("poignee").value,chelem:$("chelem").value};
+ if(d.partenaire===d.preneur)d.partenaire=-1;
+ return{d:d};
+}
+function explique(d){
+ var r=calcul(d),D=$("detail"),i,t;D.textContent="";
+ D.appendChild(el("p",etat.noms[d.preneur]+" "+(r.ok?"réussit":"chute")+" : "+f(d.points)+" points pour "+r.seuil+" à faire ("+(r.ok?"+":"−")+f(Math.abs(r.diff))+")."));
+ t=(r.ok?"":"−")+"(25 + "+f(Math.abs(r.diff))+")";if(d.petit!=="non")t="("+t+(d.petit==="attaque"?" + 10":" − 10")+" du Petit au bout)";t+=" × "+r.mult;
+ if(d.poignee!=="aucune")t+=(r.ok?" + ":" − ")+POI[d.poignee]+" (poignée)";
+ if(CHE[d.chelem])t+=(CHE[d.chelem]>0?" + ":" − ")+Math.abs(CHE[d.chelem])+" (chelem)";
+ D.appendChild(el("p","Une part vaut "+t+" = "+f(r.part)+"."));
+ var p=el("p"),b=el("strong",r.scores.map(function(s,i){return etat.noms[i]+" "+sg(s)}).join(" · "));p.appendChild(b);D.appendChild(p);
+ return r;
+}
+function totaux(){var t=[],i;for(i=0;i<etat.n;i++)t.push(0);etat.donnes.forEach(function(d){calcul(d).scores.forEach(function(s,i){t[i]+=s})});return t}
+function feuille(){
+ var T=$("feuille"),h=T.tHead,b=T.tBodies[0],p=T.tFoot,r,i;h.textContent=b.textContent=p.textContent="";
+ r=h.insertRow();["Donne"].concat(etat.noms.slice(0,etat.n)).forEach(function(x){r.appendChild(el("th",x))});
+ etat.donnes.forEach(function(d,k){
+  r=b.insertRow();var c=r.insertCell();c.appendChild(el("span",(k+1)+". "+NOM[d.contrat]+", "+etat.noms[d.preneur]+" "));
+  calcul(d).scores.forEach(function(s){r.insertCell().textContent=sg(s)});
+  var x=el("button","✎");x.type="button";x.title="Corriger";x.setAttribute("aria-label","Corriger la donne "+(k+1));x.onclick=function(){charge(k)};c.appendChild(x);
+ });
+ r=p.insertRow();r.insertCell().textContent="Total";totaux().forEach(function(s){r.insertCell().textContent=sg(s)});
+ $("vide").hidden=etat.donnes.length>0;$("bloc-feuille").hidden=!etat.donnes.length;
+ document.querySelectorAll('input[name="n"]').forEach(function(e){e.disabled=etat.donnes.length>0});
+ $("fige").hidden=!etat.donnes.length;
+}
+function charge(k){
+ var d=etat.donnes[k];modif=k;$("preneur").value=d.preneur;$("partenaire").value=d.partenaire;coche("contrat",d.contrat);coche("bouts",d.bouts);coche("camp","attaque");
+ $("points").value=f(d.points);$("petit").value=d.petit;$("poignee").value=d.poignee;$("chelem").value=d.chelem;
+ $("ajouter").textContent="Enregistrer la donne "+(k+1);$("suppr").hidden=false;explique(d);$("calc").scrollIntoView();
+}
+function fin(){modif=-1;$("ajouter").textContent="Ajouter à la feuille de marque";$("suppr").hidden=true;$("points").value="";$("petit").value="non";$("poignee").value="aucune";$("chelem").value="aucun"}
+function msg(x){$("msg").textContent=x}
+coche("n",etat.n);for(var i=0;i<5;i++)(function(i){var e=$("nom-"+i);e.value=etat.noms[i];e.oninput=function(){etat.noms[i]=e.value.trim().slice(0,16)||"Joueur "+(i+1);garde();listes();feuille()}})(i);
+document.querySelectorAll('input[name="n"]').forEach(function(e){e.onchange=function(){etat.n=+e.value;garde();listes();feuille()}});
+$("calc").addEventListener("input",function(e){if(e.target.name==="n"||/^nom-/.test(e.target.id))return;var x=lire();msg("");if(x.d)explique(x.d);else $("detail").textContent=x.err});
+$("calc").onsubmit=function(e){e.preventDefault();var x=lire();if(x.err){msg(x.err);$("points").focus();return}
+ explique(x.d);if(modif>=0)etat.donnes[modif]=x.d;else etat.donnes.push(x.d);garde();fin();feuille();msg("Donne enregistrée.")};
+$("suppr").onclick=function(){if(modif>=0){etat.donnes.splice(modif,1);garde();fin();feuille();msg("Donne supprimée.")}};
+var arme=false;$("neuve").onclick=function(){var b=$("neuve");if(!arme){arme=true;b.textContent="Effacer toute la feuille ? Toucher encore";setTimeout(function(){arme=false;b.textContent="Nouvelle partie"},4000);return}arme=false;b.textContent="Nouvelle partie";etat.donnes=[];garde();fin();feuille()};
+$("copier").onclick=function(){
+ var t=totaux().map(function(s,i){return{n:etat.noms[i],s:s}}).sort(function(a,b){return b.s-a.s});
+ var x="Tarot, "+etat.donnes.length+" donne"+(etat.donnes.length>1?"s":"")+"\n"+t.map(function(a,i){return(i+1)+". "+a.n+" : "+sg(a.s)}).join("\n")+"\nCompté avec "+location.href.split(/[?#]/)[0];
+ if(navigator.share){navigator.share({text:x}).catch(function(){});return}
+ if(navigator.clipboard)navigator.clipboard.writeText(x).then(function(){$("copie").textContent="Récapitulatif copié : collez-le dans votre message."},function(){$("copie").textContent=x});else $("copie").textContent=x};
+$("imprimer").onclick=function(){window.print()};
+listes();feuille();
+})();
+</script>
+</body>
+</html>
