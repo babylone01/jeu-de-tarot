@@ -27,7 +27,7 @@ Extrait, à 4 joueurs : part des Gardes réussies selon la main du preneur avant
 
 - [Compteur de points](https://tarot-gothique-2026.fr/calculateur-points-jeu-de-tarot.html) à 3, 4 ou 5 joueurs
 - [Feuille de score à imprimer](https://tarot-gothique-2026.fr/feuille-score-jeu-de-tarot.html)
-- [Donne du jour](https://tarot-gothique-2026.fr/donne-du-jour-jeu-de-tarot.html) et [18 exercices corrigés](https://tarot-gothique-2026.fr/exercices-jeu-de-tarot-corriges.html)
+- [Donne du jour](https://tarot-gothique-2026.fr/donne-du-jour-jeu-de-tarot.html) et [24 exercices corrigés](https://tarot-gothique-2026.fr/exercices-jeu-de-tarot-corriges.html)
 
 ## Règles et guides
 
