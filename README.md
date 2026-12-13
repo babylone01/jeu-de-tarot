@@ -37,4 +37,4 @@ Extrait, à 4 joueurs : part des Gardes réussies selon la main du preneur avant
 - [À 3, 4 ou 5 joueurs](https://tarot-gothique-2026.fr/jeu-de-tarot-3-4-5-joueurs.html), [à 5](https://tarot-gothique-2026.fr/jeu-de-tarot-a-5.html), [à 2](https://tarot-gothique-2026.fr/jouer-au-tarot-a-2-joueurs.html)
 - [Tarot ou belote ?](https://tarot-gothique-2026.fr/tarot-ou-belote-differences.html)
 
-Deux règles maison du jeu sont signalées sur les pages concernées : l'Excuse reste à son joueur sans carte d'échange, sauf au dernier pli, et à 5 la couleur du Roi appelé ne s'entame pas au premier pli, sauf avec ce Roi.
+Une règle maison du jeu est signalée sur les pages concernées : l'Excuse reste à son joueur sans carte d'échange, sauf au dernier pli.
