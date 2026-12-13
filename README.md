@@ -8,6 +8,7 @@ Ce dépôt contient le site [tarot-gothique-2026.fr](https://tarot-gothique-2026
 |---|---|---|
 | Combien d'atouts pour réussir une Garde, à 3, 4 et 5 joueurs | 552 310 donnes | [résultats](https://tarot-gothique-2026.fr/combien-atouts-prendre-jeu-de-tarot.html) et [fichier CSV](donnees-prise-jeu-de-tarot.csv) |
 | Zéro, une ou deux coupes à l'écart | 185 532 donnes | [résultats](https://tarot-gothique-2026.fr/ecart-jeu-de-tarot-coupe.html) |
+| Petit au bout : réussite selon le nombre d'atouts, à 4 | 194 692 donnes | [résultats](https://tarot-gothique-2026.com/blog/petit-au-bout-tarot.html) |
 | Quel Roi appeler à 5 joueurs | 135 426 donnes | [résultats](https://tarot-gothique-2026.fr/quel-roi-appeler-jeu-de-tarot-a-5.html) |
 | Bouts au chien, poignées, Petit sec | calcul exact | [probabilités](https://tarot-gothique-2026.fr/probabilites-jeu-de-tarot.html) |
 | La distribution du jeu est-elle régulière ? | 1 000 000 de donnes | [mesure](https://tarot-gothique-2026.com/ia-tarot.html) |
