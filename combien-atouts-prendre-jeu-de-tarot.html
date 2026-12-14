@@ -97,7 +97,7 @@ header.bandeau.court::after{content:"";position:absolute;inset:0;background:line
 
 <main>
 <section id="outil">
-<div class="ex-h2" data-niv="2">Votre main : prendre ou passer ?</div>
+<h2 class="ex-h2" data-niv="2">Votre main : prendre ou passer ?</h2>
 <p>Comptez le Petit et le 21 dans les atouts, mais pas l'Excuse. Le résultat s'affiche tout de suite.</p>
 <div class="prise"><label for="pj">Joueurs<select id="pj"><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option></select></label><label for="pa">Atouts<select id="pa"><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7" selected>7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option></select></label><label for="pb">Bouts (Excuse comprise)<select id="pb"><option value="0">0</option><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option></select></label><label for="pr">Rois<select id="pr"><option value="0">0</option><option value="1" selected>1</option><option value="2">2</option><option value="3">3 ou 4</option></select></label></div>
 <p id="pres" class="pres" role="status" aria-live="polite"></p>
@@ -124,27 +124,27 @@ o.innerHTML='<strong>'+v+'</strong> Une Garde réussit dans <strong>'+p+' %</str
 </section>
 
 <section id="quatre">
-<h3 class="ex-h2" data-niv="2">Jeu de tarot à 4 : réussite d'une Garde selon la main</h3>
+<h2 class="ex-h2" data-niv="2">Jeu de tarot à 4 : réussite d'une Garde selon la main</h2>
 <p>Mesure sur 197 917 donnes. En vert, les mains qui réussissent au moins une fois sur deux. Un tiret signale moins de 200 donnes : trop peu pour conclure.</p>
 <div class="defile"><table class="mes"><thead><tr><th>Atouts</th><th>0 Bout</th><th>1 Bout</th><th>2 Bouts</th><th>3 Bouts</th></tr></thead><tbody><tr><th>3</th><td class="non">3 %</td><td class="non">10 %</td><td class="non">41 %</td><td>–</td></tr><tr><th>4</th><td class="non">4 %</td><td class="non">16 %</td><td class="oui">51 %</td><td class="oui">72 %</td></tr><tr><th>5</th><td class="non">7 %</td><td class="non">22 %</td><td class="oui">61 %</td><td class="oui">86 %</td></tr><tr><th>6</th><td class="non">13 %</td><td class="non">32 %</td><td class="oui">73 %</td><td class="oui">92 %</td></tr><tr><th>7</th><td class="non">19 %</td><td class="non">43 %</td><td class="oui">83 %</td><td class="oui">96 %</td></tr><tr><th>8</th><td class="non">29 %</td><td class="oui">57 %</td><td class="oui">91 %</td><td>–</td></tr><tr><th>9</th><td class="non">39 %</td><td class="oui">68 %</td><td class="oui">97 %</td><td>–</td></tr><tr><th>10</th><td>–</td><td class="oui">81 %</td><td>–</td><td>–</td></tr></tbody></table></div>
 <p>Le nombre de Bouts pèse plus que les atouts : à 6 atouts, passer d'un à deux Bouts fait monter la réussite de 32 % à 73 %. C'est logique, car le <a href="jeu-de-tarot-bouts.html">seuil à atteindre</a> baisse de 51 à 41 points.</p>
 </section>
 
 <section id="rois">
-<h4 class="ex-h2" data-niv="2">Ce que les Rois changent au jeu de tarot</h4>
+<h2 class="ex-h2" data-niv="2">Ce que les Rois changent au jeu de tarot</h2>
 <p>À 4 joueurs, avec un seul Bout en main :</p>
 <div class="defile"><table class="mes"><thead><tr><th>Atouts</th><th>0 Roi</th><th>1 Roi</th><th>2 Rois</th><th>3 Rois ou 4</th></tr></thead><tbody><tr><th>5</th><td class="non">14 %</td><td class="non">22 %</td><td class="non">32 %</td><td class="non">44 %</td></tr><tr><th>6</th><td class="non">23 %</td><td class="non">33 %</td><td class="non">43 %</td><td class="oui">56 %</td></tr><tr><th>7</th><td class="non">32 %</td><td class="non">46 %</td><td class="oui">57 %</td><td class="oui">75 %</td></tr><tr><th>8</th><td class="non">46 %</td><td class="oui">62 %</td><td class="oui">72 %</td><td>–</td></tr></tbody></table></div>
 </section>
 
 <section id="quel-bout">
-<div class="ex-h2" data-niv="2">Quel Bout aide le plus le preneur ?</div>
+<h2 class="ex-h2" data-niv="2">Quel Bout aide le plus le preneur ?</h2>
 <p>Le 21, nettement. C'est le seul Bout imprenable : il fait un pli à coup sûr, alors que le Petit peut être pris. Réussite d'une Garde à 4 joueurs quand c'est votre unique Bout en main, sur une seconde série de 642 157 donnes :</p>
 <div class="defile"><table class="mes"><thead><tr><th>Atouts</th><th>Le Petit</th><th>Le 21</th><th>L'Excuse</th></tr></thead><tbody><tr><th>5</th><td class="non">19 %</td><td class="non">28 %</td><td class="non">20 %</td></tr><tr><th>6</th><td class="non">28 %</td><td class="non">40 %</td><td class="non">27 %</td></tr><tr><th>7</th><td class="non">38 %</td><td class="oui">53 %</td><td class="non">35 %</td></tr><tr><th>8</th><td class="non">50 %</td><td class="oui">66 %</td><td class="non">50 %</td></tr></tbody></table></div>
 <p>Une coupe franche aide aussi, mais moins : avec 7 atouts et un Bout, la réussite est de 48 % quand une couleur manque dans la main, contre 42 % quand chaque couleur compte au moins deux cartes.</p>
 </section>
 
 <section id="trois-cinq">
-<h5 class="ex-h2" data-niv="2">Prendre au jeu de tarot à 3 ou à 5 joueurs</h5>
+<h2 class="ex-h2" data-niv="2">Prendre au jeu de tarot à 3 ou à 5 joueurs</h2>
 <p><strong>À 3 joueurs</strong> (161 994 donnes), chacun a 24 cartes : les atouts sont plus nombreux dans toutes les mains, il en faut donc davantage.</p>
 <div class="defile"><table class="mes"><thead><tr><th>Atouts</th><th>0 Bout</th><th>1 Bout</th><th>2 Bouts</th><th>3 Bouts</th></tr></thead><tbody><tr><th>4</th><td class="non">4 %</td><td class="non">18 %</td><td class="oui">65 %</td><td>–</td></tr><tr><th>5</th><td class="non">6 %</td><td class="non">23 %</td><td class="oui">70 %</td><td class="oui">94 %</td></tr><tr><th>6</th><td class="non">9 %</td><td class="non">27 %</td><td class="oui">76 %</td><td class="oui">95 %</td></tr><tr><th>7</th><td class="non">14 %</td><td class="non">37 %</td><td class="oui">82 %</td><td class="oui">97 %</td></tr><tr><th>8</th><td class="non">22 %</td><td class="non">48 %</td><td class="oui">90 %</td><td class="oui">99 %</td></tr><tr><th>9</th><td class="non">31 %</td><td class="oui">60 %</td><td class="oui">94 %</td><td class="oui">100 %</td></tr><tr><th>10</th><td class="non">39 %</td><td class="oui">70 %</td><td class="oui">98 %</td><td class="oui">100 %</td></tr><tr><th>11</th><td class="oui">51 %</td><td class="oui">79 %</td><td class="oui">98 %</td><td>–</td></tr></tbody></table></div>
 <p><strong>À 5 joueurs</strong> (192 399 donnes), le partenaire appelé aide le preneur : on peut prendre avec moins d'atouts.</p>
@@ -153,7 +153,7 @@ o.innerHTML='<strong>'+v+'</strong> Une Garde réussit dans <strong>'+p+' %</str
 </section>
 
 <section id="methode">
-<div class="ex-h2" data-niv="2">Comment nous avons mesuré</div>
+<h2 class="ex-h2" data-niv="2">Comment nous avons mesuré</h2>
 <ul><li>Cartes mélangées au hasard ; les donnes avec un Petit sec sont écartées, comme dans le jeu.</li><li>Le même joueur prend toujours une Garde, quelle que soit sa main. Il prend le chien, fait son écart et, à 5, appelle un Roi.</li><li>Toutes les mains sont jouées par l'IA du jeu, sans voir les cartes cachées des autres.</li><li>La réussite est calculée avec les seuils habituels : 36, 41, 51 ou 56 points.</li></ul>
 <p><strong>Limites.</strong> C'est une simulation, pas un relevé de parties humaines. Elle mesure une Garde prise sans tenir compte des enchères des autres. Les chiffres réunissent des mains très différentes : une coupe ou une longue couleur change beaucoup de choses.</p>
 <p>Vous pouvez réutiliser ces chiffres en citant Tarot Gothique 2026 et cette page : <a href="donnees-prise-jeu-de-tarot.csv" download>télécharger le tableau complet (CSV)</a>.</p>
@@ -162,12 +162,12 @@ o.innerHTML='<strong>'+v+'</strong> Une Garde réussit dans <strong>'+p+' %</str
 
 <p class="encadre">Testez-vous chaque jour : la <a href="donne-du-jour-jeu-de-tarot.html">donne du jour</a> vous montre une main, à vous de dire si vous la prenez.</p>
 <section id="faq">
-<h6 class="ex-h2" data-niv="2">Prendre ou passer au jeu de tarot : vos questions</h6>
+<h2 class="ex-h2" data-niv="2">Prendre ou passer au jeu de tarot : vos questions</h2>
 <details><summary>Combien d'atouts faut-il pour prendre au tarot à 4 joueurs ?</summary><p>À 4 joueurs, avec un seul Bout en main, il faut 8 atouts pour qu'une Garde réussisse plus d'une fois sur deux. Avec deux Bouts, 4 atouts suffisent. Sans Bout, la Garde reste perdante en moyenne, même avec 9 atouts (39 % de réussite). Le Petit et le 21 sont comptés dans les atouts, pas l'Excuse.</p></details><details><summary>Peut-on prendre avec 6 atouts et un Bout ?</summary><p>C'est risqué à 4 joueurs : 32 % de réussite en moyenne. À 5 joueurs, la même main réussit dans 66 % des cas, grâce au partenaire.</p></details><details><summary>Les Rois comptent-ils beaucoup ?</summary><p>Oui. À 4 joueurs, avec 7 atouts et un Bout, la réussite passe de 32 % sans Roi à 57 % avec deux Rois.</p></details><details><summary>Quel est le meilleur Bout à avoir pour prendre ?</summary><p>Le 21. À 4 joueurs, avec 7 atouts et un seul Bout, une Garde réussit dans 53 % des cas avec le 21, 38 % avec le Petit et 35 % avec l'Excuse.</p></details><details><summary>Ces chiffres valent-ils pour des joueurs humains ?</summary><p>Ils donnent un ordre de grandeur. Toutes les mains ont été jouées par l'IA de Tarot Gothique 2026, pas par des joueurs. Une table forte en défense, ou très débutante, donnera d'autres résultats.</p></details>
 </section>
 <!-- maillage:debut -->
 <nav id="aller-plus-loin" aria-label="Autres pages">
-<div class="ex-h2" data-niv="2">Pour aller plus loin au tarot</div>
+<h2 class="ex-h2" data-niv="2">Pour aller plus loin au tarot</h2>
 <ul>
 <li><a href="obligations-jeu-de-tarot-couper-monter.html">Couper, monter ou pisser</a></li>
 <li><a href="prendre-ou-passer-jeu-de-tarot-mains.html">Prendre ou passer ?</a></li>
